@@ -1,5 +1,5 @@
 {
-  "count": 7,
+  "count": 8,
   "tools": [
     {
       "access": "Runs locally as a CLI over your repository and writes graph artifacts to disk; no account needed for local use.",
@@ -119,6 +119,23 @@
       "stars_at_import": 7610,
       "title": "ThreeUI",
       "why": "The collection's 3D skills teach building scenes; ThreeUI is the pick-up-and-use counterpart — production hero components an agent can drop into a React app. Young and synced from a private main project, so the access line states the caveats plainly."
+    },
+    {
+      "access": "Runs locally as a Python library/CLI and fetches and crawls web pages (anti-bot handling surface); no account needed for local use.",
+      "added": "2026-12-04",
+      "description": "A Python web-scraping framework for fetching, parsing and crawling pages at scale, with adaptive parsing that survives site changes.",
+      "kind": "library",
+      "license": "BSD-3-Clause",
+      "name": "scrapling",
+      "paid": false,
+      "source": {
+        "commit": "6c61f60fc4bed0e3c673cc425bb5cd29671f39a1",
+        "repo": "D4Vinci/Scrapling",
+        "url": "https://github.com/D4Vinci/Scrapling"
+      },
+      "stars_at_import": 107978,
+      "title": "Scrapling",
+      "why": "Defuddle turns one page into Markdown and ScrapeCreators is a paid social API; Scrapling is the local, general-purpose scraping engine between them — the shelf's crawling workhorse."
     }
   ]
 }

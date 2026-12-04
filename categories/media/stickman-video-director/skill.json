@@ -1,0 +1,24 @@
+{
+  "adaptations": "",
+  "adapted": false,
+  "added": "2026-12-04",
+  "category": "media",
+  "description": "Directs script-to-video production of animated stickman videos: scene breakdown, validated prompts, reference assets and workflow checks. Use for stickman explainer/story videos.",
+  "entry": "link-only",
+  "license": "MIT",
+  "name": "stickman-video-director",
+  "requires": [],
+  "source": {
+    "commit": "c39778a8cb77a30fe83b57db23711d1ba4850ab8",
+    "path": "skills/directing-stickman-videos",
+    "repo": "kaomei/stickman-video-director",
+    "url": "https://github.com/kaomei/stickman-video-director"
+  },
+  "stars_at_import": 9897,
+  "tags": [
+    "video",
+    "generative"
+  ],
+  "title": "Stickman Video Director",
+  "why": "A distinct stickman-video niche the Remotion/GSAP cluster does not cover. Listed link-only: the upstream skill ships a heavy asset library (audio packs, reference images) that does not belong vendored in this collection."
+}

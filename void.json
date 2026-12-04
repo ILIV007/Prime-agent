@@ -1,6 +1,6 @@
 {
   "about": "Void is a link-only shelf for things that were vetted and found genuinely valuable, but do not belong in the collection: they are platforms, plugins, dashboards, or infrastructure — not standalone skills — or they duplicate an entry that already exists. Void entries are NOT skills and are never counted anywhere: not in the skills total, not in any category, not in the MCP count, not in tag statistics. Nothing here is vendored; each entry only links to its source. No cap — admission is by merit alone: vetted, genuinely valuable, and not for the main collection. Void never flows into skills.json or mcps.json.",
-  "count": 21,
+  "count": 22,
   "entries": [
     {
       "added": "2026-11-14",
@@ -316,6 +316,21 @@
       "title": "FORMA",
       "why_not_included": "Real but two days old at review with self-reported benchmarks; the kernel is polyhedral mesh (faceted .step export, no analytic cylinders/NURBS), so 'B-rep / Blender replacement' overstates it. GPL also bars copying its SKILL.md into this MIT collection. Void + watch; MCP shelf only after survival or an independent test.",
       "why_valuable": "Zero-install, no-GPU 3D modeling an agent can drive headlessly — complementary to the Blender MCP entry, which needs a real Blender install."
+    },
+    {
+      "added": "2026-12-04",
+      "description": "An App Store and Google Play rejection playbook: compliance checks and fixes for common review rejections, shipped as agent skills.",
+      "license": "OpenRoots Agent License 2.3 (nonstandard)",
+      "name": "app-store-compliance",
+      "source": {
+        "commit": "ad37ccff08d6aeb3d0eb7eeb8ab4e8145412eade",
+        "repo": "mjmirza/app-store-compliance",
+        "url": "https://github.com/mjmirza/app-store-compliance"
+      },
+      "stars_at_import": 11126,
+      "title": "App Store Compliance",
+      "why_not_included": "Its nonstandard OpenRoots Agent License 2.3 blocks copying the skill text into this MIT collection, so it is recorded link-only with the licence caveat stated.",
+      "why_valuable": "A practical, field-tested map of store-review rejection causes and remedies that agents shipping mobile apps can consult at the source."
     }
   ]
 }
