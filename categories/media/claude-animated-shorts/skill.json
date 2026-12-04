@@ -1,0 +1,24 @@
+{
+  "adaptations": "",
+  "adapted": false,
+  "added": "2026-12-04",
+  "category": "media",
+  "description": "Produces animated story shorts with three.js and Remotion: reference-frame analysis, scene construction and QA sheets. Use for short-form animated storytelling.",
+  "entry": "link-only",
+  "license": "MIT",
+  "name": "claude-animated-shorts",
+  "requires": [],
+  "source": {
+    "commit": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+    "path": ".",
+    "repo": "mromidev/claude-animated-shorts",
+    "url": "https://github.com/mromidev/claude-animated-shorts"
+  },
+  "stars_at_import": 6193,
+  "tags": [
+    "video",
+    "3d"
+  ],
+  "title": "Claude Animated Shorts",
+  "why": "An end-to-end animated-shorts workflow distinct from the Remotion/GSAP technique entries. Listed link-only: it carries large reference frame/sheet image sets that stay upstream."
+}

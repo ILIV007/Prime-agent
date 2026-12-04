@@ -1,5 +1,5 @@
 {
-  "count": 146,
+  "count": 149,
   "skills": [
     {
       "adaptations": "Original skill, authored for this repository (Cookbook) by Rick on 2026-12-04 — not imported from upstream. The checklist topics were prompted by a short-form video listing app-performance tips (BreakingBreach reel, 2026-11-01); the video's gated toolkit was never opened, every instruction is written from scratch, and no benchmark figures are copied. source.commit records main's HEAD at authoring time; the skill's own history is this repo's history.",
@@ -2353,6 +2353,30 @@
       "special": false
     },
     {
+      "adaptations": "",
+      "adapted": false,
+      "added": "2026-12-04",
+      "category": "media",
+      "description": "Produces animated story shorts with three.js and Remotion: reference-frame analysis, scene construction and QA sheets. Use for short-form animated storytelling.",
+      "entry": "link-only",
+      "license": "MIT",
+      "name": "claude-animated-shorts",
+      "requires": [],
+      "source": {
+        "commit": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+        "path": ".",
+        "repo": "mromidev/claude-animated-shorts",
+        "url": "https://github.com/mromidev/claude-animated-shorts"
+      },
+      "stars_at_import": 6193,
+      "tags": [
+        "video",
+        "3d"
+      ],
+      "title": "Claude Animated Shorts",
+      "why": "An end-to-end animated-shorts workflow distinct from the Remotion/GSAP technique entries. Listed link-only: it carries large reference frame/sheet image sets that stay upstream."
+    },
+    {
       "name": "clayzo-animation-authoring",
       "title": "clayzo-animation-authoring",
       "description": "Agent-first interactive animation authoring: write motion graphics as code, frame-check every frame with clayzo review, and ship live on the web or natively in Swift.",
@@ -2598,6 +2622,30 @@
         "react"
       ],
       "special": false
+    },
+    {
+      "adaptations": "",
+      "adapted": false,
+      "added": "2026-12-04",
+      "category": "media",
+      "description": "Directs script-to-video production of animated stickman videos: scene breakdown, validated prompts, reference assets and workflow checks. Use for stickman explainer/story videos.",
+      "entry": "link-only",
+      "license": "MIT",
+      "name": "stickman-video-director",
+      "requires": [],
+      "source": {
+        "commit": "c39778a8cb77a30fe83b57db23711d1ba4850ab8",
+        "path": "skills/directing-stickman-videos",
+        "repo": "kaomei/stickman-video-director",
+        "url": "https://github.com/kaomei/stickman-video-director"
+      },
+      "stars_at_import": 9897,
+      "tags": [
+        "video",
+        "generative"
+      ],
+      "title": "Stickman Video Director",
+      "why": "A distinct stickman-video niche the Remotion/GSAP cluster does not cover. Listed link-only: the upstream skill ships a heavy asset library (audio packs, reference images) that does not belong vendored in this collection."
     },
     {
       "name": "video",
@@ -3181,6 +3229,32 @@
         "automation"
       ],
       "special": true
+    },
+    {
+      "adaptations": "Imported verbatim from upstream skills/reverse-api-engineer (SKILL.md + references) at the pinned commit; only Prime metadata (this skill.json) was added. Qualification preserved from triage: the reel that surfaced this project gated its repo link behind a comment funnel that was never opened, so the match rests on exact project name plus described function, not proof.",
+      "adapted": false,
+      "added": "2026-12-04",
+      "category": "reverse-engineering",
+      "description": "Reverse engineer a website's private HTTP API into a typed, runnable client: a browser performs the task while the rae CLI reads the site's real network traffic, then a model writes the client, with a capture-generate-verify loop. Use when a site has no public API, or the public one lacks what the browser can do.",
+      "entry": "full",
+      "license": "MIT",
+      "name": "reverse-api-engineer",
+      "requires": [
+        "reverse-api-engineer CLI (rae)"
+      ],
+      "source": {
+        "commit": "5868caea31f0f50442a716a6a1a993f049a525a6",
+        "path": "skills/reverse-api-engineer",
+        "repo": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer"
+      },
+      "stars_at_import": 5091,
+      "tags": [
+        "api",
+        "automation"
+      ],
+      "title": "Reverse API Engineer",
+      "why": "The collection can scrape pages (Scrapling) and read docs, but nothing turns a site's private network traffic into a typed API client; this is that missing procedure, complementary to Scrapling rather than a duplicate."
     },
     {
       "name": "reverse-engineer-anything",
