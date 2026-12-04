@@ -1,0 +1,23 @@
+{
+  "adaptations": "Original skill, authored for this repository (Cookbook) by Rick on 2026-12-04 — not imported from upstream. The checklist topics were prompted by a short-form video listing app-performance tips (BreakingBreach reel, 2026-11-01); the video's gated toolkit was never opened, every instruction is written from scratch, and no benchmark figures are copied. source.commit records main's HEAD at authoring time; the skill's own history is this repo's history.",
+  "adapted": false,
+  "added": "2026-12-04",
+  "category": "cookbook",
+  "description": "Speed up a slow web or mobile app with a measure-first pass: record a repeatable baseline, classify the real bottleneck, apply the smallest targeted fix, then re-measure against the baseline. Use when an app feels slow, loses users to latency, or needs a performance hardening pass before launch.",
+  "entry": "full",
+  "license": "MIT",
+  "name": "app-performance",
+  "requires": [],
+  "source": {
+    "commit": "7891c63348836186644838edf794d7687d3b1e09",
+    "path": "categories/cookbook/app-performance",
+    "repo": "ILIV007/Prime-agent",
+    "url": "https://github.com/ILIV007/Prime-agent"
+  },
+  "stars_at_import": null,
+  "tags": [
+    "workflow"
+  ],
+  "title": "App Performance",
+  "why": "Prime has narrower performance skills (GSAP, React, canary watching) but no general measure-first loop for a slow app; this fills that gap with a baseline-to-re-measure discipline that refuses to optimise on a guess."
+}

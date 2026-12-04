@@ -1,6 +1,6 @@
 {
   "about": "Void is a link-only shelf for things that were vetted and found genuinely valuable, but do not belong in the collection: they are platforms, plugins, dashboards, or infrastructure — not standalone skills — or they duplicate an entry that already exists. Void entries are NOT skills and are never counted anywhere: not in the skills total, not in any category, not in the MCP count, not in tag statistics. Nothing here is vendored; each entry only links to its source. No cap — admission is by merit alone: vetted, genuinely valuable, and not for the main collection. Void never flows into skills.json or mcps.json.",
-  "count": 18,
+  "count": 21,
   "entries": [
     {
       "added": "2026-11-14",
@@ -48,214 +48,214 @@
       "why_valuable": "A huge, real design-skill library — the largest single source of design craft in the agent-skill world."
     },
     {
-      "name": "langfuse",
-      "title": "Langfuse",
+      "added": "2026-11-14",
       "description": "Open-source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry.",
-      "why_valuable": "The leading open-source observability platform for LLM apps and agents — traces, evals, cost tracking, prompt/skill management; the collection has no observability entry, and the owner builds five AI bots.",
-      "why_not_included": "A self-hosted platform, not a skill; open-core with paid cloud features.",
-      "source": {
-        "repo": "langfuse/langfuse",
-        "url": "https://github.com/langfuse/langfuse",
-        "commit": "48a31810e1c6e6a4a589b1eacc5eecc7960c9b87"
-      },
       "license": "MIT (core) + Enterprise License (ee/)",
+      "name": "langfuse",
+      "source": {
+        "commit": "48a31810e1c6e6a4a589b1eacc5eecc7960c9b87",
+        "repo": "langfuse/langfuse",
+        "url": "https://github.com/langfuse/langfuse"
+      },
       "stars_at_import": 37422,
-      "added": "2026-11-14"
+      "title": "Langfuse",
+      "why_not_included": "A self-hosted platform, not a skill; open-core with paid cloud features.",
+      "why_valuable": "The leading open-source observability platform for LLM apps and agents — traces, evals, cost tracking, prompt/skill management; the collection has no observability entry, and the owner builds five AI bots."
     },
     {
-      "name": "paper-qa",
-      "title": "paper-qa",
+      "added": "2026-11-14",
       "description": "High-accuracy RAG for answering questions from scientific documents with citations.",
-      "why_valuable": "The most distinctive missing research tool: citation-grounded Q&A over scientific papers — nothing in the research cluster reads papers.",
-      "why_not_included": "A Python library/agent, not a skill.",
+      "license": "Apache-2.0",
+      "name": "paper-qa",
       "source": {
+        "commit": "c692d0dfeac4a0296599f7fe21a253a58b7ac12a",
         "repo": "Future-House/paper-qa",
-        "url": "https://github.com/Future-House/paper-qa",
-        "commit": "c692d0dfeac4a0296599f7fe21a253a58b7ac12a"
+        "url": "https://github.com/Future-House/paper-qa"
       },
-      "license": "Apache-2.0",
       "stars_at_import": 9598,
-      "added": "2026-11-14"
+      "title": "paper-qa",
+      "why_not_included": "A Python library/agent, not a skill.",
+      "why_valuable": "The most distinctive missing research tool: citation-grounded Q&A over scientific papers — nothing in the research cluster reads papers."
     },
     {
-      "name": "youtube-agent-skill",
-      "title": "YouTube Agent Skill",
+      "added": "2026-11-14",
       "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas, title+thumbnail linting, edit decisions, comments, planning, viral-hunting, SEO, shorts, retention, chapters, audit.",
-      "why_valuable": "Eleven real, focused Claude skills that run a whole YouTube channel end to end — the most complete creator skill pack in the harvest.",
-      "why_not_included": "A skill pack for YouTube, a platform the owner doesn't use; short-form video is already covered by video and reel-story.",
+      "license": "MIT",
+      "name": "youtube-agent-skill",
       "source": {
+        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
         "repo": "Jakeschincariol/youtube-agent-skill",
-        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
-        "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6"
+        "url": "https://github.com/Jakeschincariol/youtube-agent-skill"
       },
-      "license": "MIT",
       "stars_at_import": 5890,
-      "added": "2026-11-14"
+      "title": "YouTube Agent Skill",
+      "why_not_included": "A skill pack for YouTube, a platform the owner doesn't use; short-form video is already covered by video and reel-story.",
+      "why_valuable": "Eleven real, focused Claude skills that run a whole YouTube channel end to end — the most complete creator skill pack in the harvest."
     },
     {
-      "name": "reverse-skill",
-      "title": "reverse-skill",
+      "added": "2026-11-14",
       "description": "Reverse Engineering / Authorized Penetration Testing / Security Research skill router pack — AI-powered routing, on-demand toolchain bootstrapping.",
-      "why_valuable": "The skill router for RE and security research (44k★) — teaches an agent which tool to reach for (jadx, apktool, Frida, native libs); the owner explicitly asked to hunt hacking/security skills.",
-      "why_not_included": "89 skills, heavily offensive (EDR bypass, attack chains); REA already represents reverse-engineering in the main collection.",
+      "license": "MIT",
+      "name": "reverse-skill",
       "source": {
+        "commit": "b972ad0e90f26d8f044828f004da22a4a585da12",
         "repo": "zhaoxuya520/reverse-skill",
-        "url": "https://github.com/zhaoxuya520/reverse-skill",
-        "commit": "b972ad0e90f26d8f044828f004da22a4a585da12"
+        "url": "https://github.com/zhaoxuya520/reverse-skill"
       },
-      "license": "MIT",
       "stars_at_import": 44640,
-      "added": "2026-11-14"
+      "title": "reverse-skill",
+      "why_not_included": "89 skills, heavily offensive (EDR bypass, attack chains); REA already represents reverse-engineering in the main collection.",
+      "why_valuable": "The skill router for RE and security research (44k★) — teaches an agent which tool to reach for (jadx, apktool, Frida, native libs); the owner explicitly asked to hunt hacking/security skills."
     },
     {
-      "name": "hyperframes",
-      "title": "Hyperframes",
+      "added": "2026-11-14",
       "description": "Write HTML. Render video. Built for agents.",
-      "why_valuable": "The agent-native programmatic video engine from HeyGen (84k★) — HTML in, MP4 out, made to be driven by agents.",
-      "why_not_included": "A render engine, not a skill; the motion cluster already has Remotion (link-only) as its representative.",
+      "license": "Apache-2.0",
+      "name": "hyperframes",
       "source": {
+        "commit": "32f562bbd00de00b0aa68acd5621fd00a7b4e0de",
         "repo": "heygen-com/hyperframes",
-        "url": "https://github.com/heygen-com/hyperframes",
-        "commit": "32f562bbd00de00b0aa68acd5621fd00a7b4e0de"
+        "url": "https://github.com/heygen-com/hyperframes"
       },
-      "license": "Apache-2.0",
       "stars_at_import": 84193,
-      "added": "2026-11-14"
+      "title": "Hyperframes",
+      "why_not_included": "A render engine, not a skill; the motion cluster already has Remotion (link-only) as its representative.",
+      "why_valuable": "The agent-native programmatic video engine from HeyGen (84k★) — HTML in, MP4 out, made to be driven by agents."
     },
     {
-      "name": "local-deep-research",
-      "title": "Local Deep Research",
+      "added": "2026-11-14",
       "description": "Local deep-research agent (~95% on SimpleQA per the author); local and cloud LLMs, 10+ search engines incl. arXiv and PubMed.",
-      "why_valuable": "The research-agent tool the owner asked about — runs locally and free, and actually does multi-step research with sources.",
-      "why_not_included": "An app/agent, not a skill; needs local models or API keys.",
+      "license": "MIT",
+      "name": "local-deep-research",
       "source": {
+        "commit": "ee7b2a550e8a19de1588ecdbef85242c9b6d831a",
         "repo": "LearningCircuit/local-deep-research",
-        "url": "https://github.com/LearningCircuit/local-deep-research",
-        "commit": "ee7b2a550e8a19de1588ecdbef85242c9b6d831a"
+        "url": "https://github.com/LearningCircuit/local-deep-research"
       },
-      "license": "MIT",
       "stars_at_import": 9582,
-      "added": "2026-11-14"
+      "title": "Local Deep Research",
+      "why_not_included": "An app/agent, not a skill; needs local models or API keys.",
+      "why_valuable": "The research-agent tool the owner asked about — runs locally and free, and actually does multi-step research with sources."
     },
     {
-      "name": "appflowy",
-      "title": "AppFlowy",
+      "added": "2026-11-14",
       "description": "AI collaborative workspace (projects, wikis, teams) where you keep control of your data; local AI via Ollama/LMStudio.",
-      "why_valuable": "The flagship open-source Notion alternative (78k★) — the most-starred item in the whole harvest, real and actively maintained.",
-      "why_not_included": "A productivity app, not a skill; outside the agent-skills scope.",
+      "license": "AGPL-3.0",
+      "name": "appflowy",
       "source": {
+        "commit": "8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93",
         "repo": "AppFlowy-IO/AppFlowy",
-        "url": "https://github.com/AppFlowy-IO/AppFlowy",
-        "commit": "8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93"
+        "url": "https://github.com/AppFlowy-IO/AppFlowy"
       },
-      "license": "AGPL-3.0",
       "stars_at_import": 78901,
-      "added": "2026-11-14"
+      "title": "AppFlowy",
+      "why_not_included": "A productivity app, not a skill; outside the agent-skills scope.",
+      "why_valuable": "The flagship open-source Notion alternative (78k★) — the most-starred item in the whole harvest, real and actively maintained."
     },
     {
-      "name": "llama-index",
-      "title": "llama-index",
+      "added": "2026-11-14",
       "description": "The document processing platform for AI — connect LLMs to documents, files, and external data.",
-      "why_valuable": "The standard RAG/document framework (52k★) — the research cluster has fetchers and search but no document-processing platform.",
-      "why_not_included": "A framework, not a skill; huge generic surface.",
+      "license": "MIT",
+      "name": "llama-index",
       "source": {
+        "commit": "99d7433f6f71888951379ccca9294e272442c832",
         "repo": "run-llama/llama_index",
-        "url": "https://github.com/run-llama/llama_index",
-        "commit": "99d7433f6f71888951379ccca9294e272442c832"
+        "url": "https://github.com/run-llama/llama_index"
       },
-      "license": "MIT",
       "stars_at_import": 52900,
-      "added": "2026-11-14"
+      "title": "llama-index",
+      "why_not_included": "A framework, not a skill; huge generic surface.",
+      "why_valuable": "The standard RAG/document framework (52k★) — the research cluster has fetchers and search but no document-processing platform."
     },
     {
-      "name": "opencreator",
-      "title": "OpenCreator",
+      "added": "2026-11-14",
       "description": "Open-source AI workspace for creators: video translation and dubbing in 120+ languages, downloader, transcription.",
-      "why_valuable": "A real creator workspace (14k★) — video dubbing/translation directly useful for the owner's channel and content work.",
-      "why_not_included": "An app, not a skill.",
-      "source": {
-        "repo": "krillinai/OpenCreator",
-        "url": "https://github.com/krillinai/OpenCreator",
-        "commit": "983a0bfa003bb6939703dc24df47eb3f7d98a883"
-      },
       "license": "Apache-2.0",
+      "name": "opencreator",
+      "source": {
+        "commit": "983a0bfa003bb6939703dc24df47eb3f7d98a883",
+        "repo": "krillinai/OpenCreator",
+        "url": "https://github.com/krillinai/OpenCreator"
+      },
       "stars_at_import": 14350,
-      "added": "2026-11-14"
+      "title": "OpenCreator",
+      "why_not_included": "An app, not a skill.",
+      "why_valuable": "A real creator workspace (14k★) — video dubbing/translation directly useful for the owner's channel and content work."
     },
     {
-      "name": "paperclip",
-      "title": "Paperclip",
+      "added": "2026-11-18",
       "description": "Self-hosted orchestration platform for companies of AI agents: an org chart of coding agents (CEO, CTO, engineers, marketers) with goal-linked task tickets, scheduled heartbeat wake-ups, per-agent budgets with spend alerts and auto-pause, approval gates, and one dashboard.",
-      "why_valuable": "The breakout agent-orchestration platform (~115k stars in eight months) and the clearest working model of budget governance over autonomous coding agents — its budget and auto-pause layer is a genuinely useful reference design even for agent fleets that never adopt it.",
-      "why_not_included": "A platform, not a skill: a self-hosted server you run, not a SKILL.md. The owner's fleet is Telegram bots on Cloudflare Workers with its own scheduling and coordination, and Paperclip's always-on multi-CLI company model burns tokens continuously, against a strict weekly-credit budget. Revisit if several coding-agent CLIs ever run in parallel on product work.",
-      "source": {
-        "repo": "paperclipai/paperclip",
-        "url": "https://github.com/paperclipai/paperclip",
-        "commit": "651749bdb463aa09d1eb2ae6e61ac3da26161a74"
-      },
       "license": "MIT",
+      "name": "paperclip",
+      "source": {
+        "commit": "651749bdb463aa09d1eb2ae6e61ac3da26161a74",
+        "repo": "paperclipai/paperclip",
+        "url": "https://github.com/paperclipai/paperclip"
+      },
       "stars_at_import": 114777,
-      "added": "2026-11-18"
+      "title": "Paperclip",
+      "why_not_included": "A platform, not a skill: a self-hosted server you run, not a SKILL.md. The owner's fleet is Telegram bots on Cloudflare Workers with its own scheduling and coordination, and Paperclip's always-on multi-CLI company model burns tokens continuously, against a strict weekly-credit budget. Revisit if several coding-agent CLIs ever run in parallel on product work.",
+      "why_valuable": "The breakout agent-orchestration platform (~115k stars in eight months) and the clearest working model of budget governance over autonomous coding agents — its budget and auto-pause layer is a genuinely useful reference design even for agent fleets that never adopt it."
     },
     {
-      "name": "craft-anything",
-      "title": "Craft Anything",
+      "added": "2026-11-20",
       "description": "A pure-Rust clean-room reverse-engineering and rebuild platform: point it at a website, app or game and its ~320 inspection tools study the original (screenshots and layout in clean-room mode, or code, disassembly and decompilation in the opt-in Deep mode), then it drives your own coding agent to build a fresh version in a stack you name, compares the result against the original at three screen widths, and refines. Ships as a desktop app, a CLI and an MCP server.",
-      "why_valuable": "A genuinely novel capability with no equivalent in the collection: an automated study, build and verify rebuild loop, not just reverse-engineering assistance. Licence-clean (MIT OR Apache-2.0), real and very actively developed — 39k stars and 7.7k forks in its first three weeks.",
-      "why_not_included": "A platform, not a skill: the repo contains zero SKILL.md files; it is a standalone Rust application (13-crate workspace) with its own inspection engine and workbench. It neighbours REA's territory from a different class — REA is a skill riding existing tools, this is a full RE platform. Caveats: three weeks old, self-declared early alpha (parts built but not yet run live), hype-velocity star growth, and using it means running an alpha desktop app that executes build commands on a local machine. Its MCP server is the piece to remember if the capability is ever wanted on tap.",
-      "source": {
-        "repo": "storytold/craft-anything",
-        "url": "https://github.com/storytold/craft-anything",
-        "commit": "b8d7d79090871af648c55b4b57641b7d6be5fe20"
-      },
       "license": "MIT OR Apache-2.0",
+      "name": "craft-anything",
+      "source": {
+        "commit": "b8d7d79090871af648c55b4b57641b7d6be5fe20",
+        "repo": "storytold/craft-anything",
+        "url": "https://github.com/storytold/craft-anything"
+      },
       "stars_at_import": 39032,
-      "added": "2026-11-20"
+      "title": "Craft Anything",
+      "why_not_included": "A platform, not a skill: the repo contains zero SKILL.md files; it is a standalone Rust application (13-crate workspace) with its own inspection engine and workbench. It neighbours REA's territory from a different class — REA is a skill riding existing tools, this is a full RE platform. Caveats: three weeks old, self-declared early alpha (parts built but not yet run live), hype-velocity star growth, and using it means running an alpha desktop app that executes build commands on a local machine. Its MCP server is the piece to remember if the capability is ever wanted on tap.",
+      "why_valuable": "A genuinely novel capability with no equivalent in the collection: an automated study, build and verify rebuild loop, not just reverse-engineering assistance. Licence-clean (MIT OR Apache-2.0), real and very actively developed — 39k stars and 7.7k forks in its first three weeks."
     },
     {
-      "name": "jiro-build",
-      "title": "Jiro",
+      "added": "2026-11-21",
       "description": "Commercial AI-prompt library for vibe-coding websites — 1525+ sections and templates with source code, plus a Jiro MCP server that connects the library to Claude Code, Cursor and Codex (paid plans only).",
-      "why_valuable": "The largest ready-made prompt + source-code library for AI website builders, with an MCP an agent can pull sections from once a paid account exists — a prompt library, not just inspiration.",
-      "why_not_included": "Proprietary and paywalled (from $39/3 months; MCP only on the $65/yr and $99 lifetime plans); no importable skill, no free tier, no public repo.",
-      "source": {
-        "repo": "jiro.build",
-        "url": "https://jiro.build",
-        "commit": "n/a"
-      },
       "license": "Proprietary (paid)",
+      "name": "jiro-build",
+      "source": {
+        "commit": "n/a",
+        "repo": "jiro.build",
+        "url": "https://jiro.build"
+      },
       "stars_at_import": 0,
-      "added": "2026-11-21"
+      "title": "Jiro",
+      "why_not_included": "Proprietary and paywalled (from $39/3 months; MCP only on the $65/yr and $99 lifetime plans); no importable skill, no free tier, no public repo.",
+      "why_valuable": "The largest ready-made prompt + source-code library for AI website builders, with an MCP an agent can pull sections from once a paid account exists — a prompt library, not just inspiration."
     },
     {
-      "name": "fontinlogo",
-      "title": "FontInLogo",
+      "added": "2026-11-21",
       "description": "Brand-to-font lookup database — which typeface powers famous logos (Netflix → Bebas Neue, Star Wars → Orbitron), with verification status per entry and free lookalike suggestions.",
-      "why_valuable": "The only font-identification reference in the orbit of the collection: a genuine lookup ('what font is behind X, what is the closest free font') with 30,000+ users.",
-      "why_not_included": "Read-only reference database with no API, no MCP and no skill — useful to consult, not importable.",
-      "source": {
-        "repo": "fontinlogo.com",
-        "url": "https://fontinlogo.com",
-        "commit": "n/a"
-      },
       "license": "Unknown",
+      "name": "fontinlogo",
+      "source": {
+        "commit": "n/a",
+        "repo": "fontinlogo.com",
+        "url": "https://fontinlogo.com"
+      },
       "stars_at_import": 0,
-      "added": "2026-11-21"
+      "title": "FontInLogo",
+      "why_not_included": "Read-only reference database with no API, no MCP and no skill — useful to consult, not importable.",
+      "why_valuable": "The only font-identification reference in the orbit of the collection: a genuine lookup ('what font is behind X, what is the closest free font') with 30,000+ users."
     },
     {
-      "name": "artex",
-      "title": "ARTEX",
+      "added": "2026-11-21",
       "description": "Self-hosted autonomous multi-agent penetration-testing platform (planner/worker loop, traffic capture, evidence-bound findings, human approvals + scope gates); 10 shipped skills, Docker + PostgreSQL, model-agnostic (Anthropic/OpenAI-compatible/Ollama). Upstream is the English translation/continuation of the now-unlisted Autumn-27 original.",
-      "why_valuable": "Autonomous multi-agent pentesting with evidence graphs is something no entry does: findings are bound to the exact request/response proving them, and the platform runs its own planner/worker loops with approvals and audit trails. BugHunter is human-driven skill hunting; ARTEX is an autonomous system with its own runtime.",
-      "why_not_included": "Its 10 SKILL.md files are ARTEX-internal components that cannot be split out — they reference \"your system prompt\" and ARTEX image paths, and assume the ARTEX runtime. api-security is a direct name duplicate of an existing entry; rea and playwright-cli duplicate existing entries (reverse-engineer-anything, playwright on the MCP shelf).",
-      "source": {
-        "repo": "BaaRai/ARTEX",
-        "url": "https://github.com/BaaRai/ARTEX",
-        "commit": "c65034c50f946e80f89489d32dd92981f883cb1d"
-      },
       "license": "AGPL-3.0",
+      "name": "artex",
+      "source": {
+        "commit": "c65034c50f946e80f89489d32dd92981f883cb1d",
+        "repo": "BaaRai/ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX"
+      },
       "stars_at_import": 14772,
-      "added": "2026-11-21"
+      "title": "ARTEX",
+      "why_not_included": "Its 10 SKILL.md files are ARTEX-internal components that cannot be split out — they reference \"your system prompt\" and ARTEX image paths, and assume the ARTEX runtime. api-security is a direct name duplicate of an existing entry; rea and playwright-cli duplicate existing entries (reverse-engineer-anything, playwright on the MCP shelf).",
+      "why_valuable": "Autonomous multi-agent pentesting with evidence graphs is something no entry does: findings are bound to the exact request/response proving them, and the platform runs its own planner/worker loops with approvals and audit trails. BugHunter is human-driven skill hunting; ARTEX is an autonomous system with its own runtime."
     },
     {
       "added": "2026-11-25",
@@ -271,6 +271,51 @@
       "title": "Open Generative AI",
       "why_not_included": "It is a creator-facing application, not an agent skill, MCP server or sub-agent definition, and generation runs on MuAPI's paid credits rather than locally by default (local engines are desktop-only) — recorded as a vetted platform link with the paid-backend caveat stated plainly.",
       "why_valuable": "A complete, MIT-licensed reference for what a multi-model generative-media studio looks like, and a usable self-hosted front end for creators who already pay for MuAPI access."
+    },
+    {
+      "added": "2026-12-04",
+      "description": "Microsoft's skill-training framework: it optimises agent skills from scored execution rollouts, with a Sleep preview that consolidates experience between sessions.",
+      "license": "MIT",
+      "name": "skillopt",
+      "source": {
+        "commit": "9a4b84873939f1ccbbc90471b37b53861077d81f",
+        "repo": "microsoft/SkillOpt",
+        "url": "https://github.com/microsoft/SkillOpt"
+      },
+      "stars_at_import": 19568,
+      "title": "SkillOpt",
+      "why_not_included": "It is a Python training framework and platform, not a standalone SKILL.md: preview/Alpha maturity, needs an API budget to run, and its benchmark claims are not independently reproduced. Recorded link-only until it matures.",
+      "why_valuable": "A distinct job from eval-harness (judging) and skill-creator (human authoring): automated skill improvement from execution feedback, from a credible source and very actively maintained."
+    },
+    {
+      "added": "2026-12-04",
+      "description": "dcx — a zero-dependency Python CLI and multi-agent orchestration framework for AI IDEs, installed via curl|bash into ~/.drcortex; ships a Persian README.",
+      "license": "MIT (claimed in README/badge; no standalone LICENSE file)",
+      "name": "drcortex",
+      "source": {
+        "commit": "17aea29a6784901c9d751c47b9482b788e51a942",
+        "repo": "DrAmir0240/DrCortex",
+        "url": "https://github.com/DrAmir0240/DrCortex"
+      },
+      "stars_at_import": 7,
+      "title": "DrCortex",
+      "why_not_included": "A tool/framework, not a skill (no SKILL.md entry point), with low maturity — a single commit, days old — and a curl|bash installer. Link-only until it matures; Tools candidacy only after further commits.",
+      "why_valuable": "A genuinely different orchestration shape for AI IDEs with zero dependencies, and a Persian README that adds value for Persian-speaking agent builders."
+    },
+    {
+      "added": "2026-12-04",
+      "description": "A pure-Rust headless 3D polyhedral modeling engine for agents: CLI, WASM package and an MCP server (eval/inspect/tx/export), with a well-formed root SKILL.md. GPL-3.0-or-later; entry is link/metadata only.",
+      "license": "GPL-3.0-or-later",
+      "name": "forma",
+      "source": {
+        "commit": "6eb9798fee52a1b78a463cde3c040386789ab52f",
+        "repo": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma"
+      },
+      "stars_at_import": 7156,
+      "title": "FORMA",
+      "why_not_included": "Real but two days old at review with self-reported benchmarks; the kernel is polyhedral mesh (faceted .step export, no analytic cylinders/NURBS), so 'B-rep / Blender replacement' overstates it. GPL also bars copying its SKILL.md into this MIT collection. Void + watch; MCP shelf only after survival or an independent test.",
+      "why_valuable": "Zero-install, no-GPU 3D modeling an agent can drive headlessly — complementary to the Blender MCP entry, which needs a real Blender install."
     }
   ]
 }
