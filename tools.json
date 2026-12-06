@@ -1,5 +1,5 @@
 {
-  "count": 8,
+  "count": 9,
   "tools": [
     {
       "access": "Runs locally as a CLI over your repository and writes graph artifacts to disk; no account needed for local use.",
@@ -136,6 +136,23 @@
       "stars_at_import": 107978,
       "title": "Scrapling",
       "why": "Defuddle turns one page into Markdown and ScrapeCreators is a paid social API; Scrapling is the local, general-purpose scraping engine between them — the shelf's crawling workhorse."
+    },
+    {
+      "access": "Runs locally as a CLI, but analysis shares skill contents and tool metadata with Snyk's analysis API; the free tier uses a SNYK_TOKEN with a daily limit, and the web Skill Inspector submits the folder to Snyk.",
+      "added": "2026-12-06",
+      "description": "Snyk's security scanner for AI agents: inventories installed skills and MCP servers and flags malicious or toxic patterns, with a zero-install web Skill Inspector for single folders.",
+      "kind": "cli",
+      "license": "Apache-2.0",
+      "name": "agent-scan",
+      "paid": false,
+      "source": {
+        "commit": "3ad54a3ed8e6f5314e8417633401a06602150b3a",
+        "repo": "snyk/agent-scan",
+        "url": "https://github.com/snyk/agent-scan"
+      },
+      "stars_at_import": 3315,
+      "title": "Snyk Agent Scan",
+      "why": "skillevaluator judges one skill's quality; Agent Scan audits everything already installed — skills and MCP servers — for malicious patterns. The shelf's agent-supply-chain guard, with its data-sharing caveats stated plainly."
     }
   ]
 }

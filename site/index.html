@@ -135,7 +135,7 @@ section.branch[data-branch="void"]{--bc:#7c8499}
     <span class="stat" style="--c:#22d3ee"><b>149</b> skills</span>
     <span class="stat" style="--c:#a855f7"><b>7</b> MCP servers</span>
     <span class="stat" style="--c:#ff2e63"><b>1</b> sub-agents</span>
-    <span class="stat" style="--c:#22c55e"><b>8</b> tools</span>
+    <span class="stat" style="--c:#22c55e"><b>9</b> tools</span>
     <span class="stat" style="--c:#7c8499"><b>22</b> Void entries</span>
     <span class="stat" style="--c:#ffd319"><b>3</b> packs</span>
     <span class="stat" style="--c:#e3b341"><b>8</b> ⭐ specials</span>
@@ -143,7 +143,7 @@ section.branch[data-branch="void"]{--bc:#7c8499}
 </header>
 <div class="wrap">
 <div class="toolbar">
-  <div class="tabs" role="group" aria-label="Collection branches"><button class="tab" data-branch="all" aria-pressed="true">All branches<span class="n">187</span></button><button class="tab" data-branch="skills" aria-pressed="false">Skills<span class="n">149</span></button><button class="tab" data-branch="mcp" aria-pressed="false">MCP servers<span class="n">7</span></button><button class="tab" data-branch="subagents" aria-pressed="false">Sub-agents<span class="n">1</span></button><button class="tab" data-branch="tools" aria-pressed="false">Tools<span class="n">8</span></button><button class="tab" data-branch="void" aria-pressed="false">Void<span class="n">22</span></button></div>
+  <div class="tabs" role="group" aria-label="Collection branches"><button class="tab" data-branch="all" aria-pressed="true">All branches<span class="n">188</span></button><button class="tab" data-branch="skills" aria-pressed="false">Skills<span class="n">149</span></button><button class="tab" data-branch="mcp" aria-pressed="false">MCP servers<span class="n">7</span></button><button class="tab" data-branch="subagents" aria-pressed="false">Sub-agents<span class="n">1</span></button><button class="tab" data-branch="tools" aria-pressed="false">Tools<span class="n">9</span></button><button class="tab" data-branch="void" aria-pressed="false">Void<span class="n">22</span></button></div>
   <input id="search" type="search" placeholder="Search every branch — names, descriptions, tags, sources…" aria-label="Search the collection">
 </div>
 <main>
@@ -1452,7 +1452,14 @@ section.branch[data-branch="void"]{--bc:#7c8499}
   <p class="branch-note">Standalone utilities an agent picks up directly — link-only, nothing vendored. Every entry states what it runs, reaches, or costs; paid services are labelled. Full list in <a href="https://github.com/ILIV007/Prime-agent/blob/main/tools.json">tools.json</a>.</p>
   
   <div class="grid">
-<article class="card" style="--catc:#22c55e" data-branch="tools" data-search="cc-switch cc-switch cross-platform desktop assistant for switching providers, models and mcp configuration across claude code, codex, opencode and other harnesses from one place. the harness-management job in one app: anyone running several coding harnesses otherwise hand-edits the same provider and mcp settings in each. app farion1231/cc-switch">
+<article class="card" style="--catc:#22c55e" data-branch="tools" data-search="agent-scan snyk agent scan snyk&#x27;s security scanner for ai agents: inventories installed skills and mcp servers and flags malicious or toxic patterns, with a zero-install web skill inspector for single folders. skillevaluator judges one skill&#x27;s quality; agent scan audits everything already installed — skills and mcp servers — for malicious patterns. the shelf&#x27;s agent-supply-chain guard, with its data-sharing caveats stated plainly. cli snyk/agent-scan">
+  <h3>Snyk Agent Scan </h3>
+  <p class="desc">Snyk&#x27;s security scanner for AI agents: inventories installed skills and MCP servers and flags malicious or toxic patterns, with a zero-install web Skill Inspector for single folders.</p>
+  <p class="why">skillevaluator judges one skill&#x27;s quality; Agent Scan audits everything already installed — skills and MCP servers — for malicious patterns. The shelf&#x27;s agent-supply-chain guard, with its data-sharing caveats stated plainly.</p>
+  <div class="meta"><span>cli</span><span>License: Apache-2.0</span><span>★ 3,315 at import</span></div>
+  <div class="access"><b>Access:</b> Runs locally as a CLI, but analysis shares skill contents and tool metadata with Snyk&#x27;s analysis API; the free tier uses a SNYK_TOKEN with a daily limit, and the web Skill Inspector submits the folder to Snyk.</div>
+  <footer><a href="https://github.com/snyk/agent-scan" target="_blank" rel="noopener">Source ↗</a></footer>
+</article><article class="card" style="--catc:#22c55e" data-branch="tools" data-search="cc-switch cc-switch cross-platform desktop assistant for switching providers, models and mcp configuration across claude code, codex, opencode and other harnesses from one place. the harness-management job in one app: anyone running several coding harnesses otherwise hand-edits the same provider and mcp settings in each. app farion1231/cc-switch">
   <h3>CC-Switch </h3>
   <p class="desc">Cross-platform desktop assistant for switching providers, models and MCP configuration across Claude Code, Codex, OpenCode and other harnesses from one place.</p>
   <p class="why">The harness-management job in one app: anyone running several coding harnesses otherwise hand-edits the same provider and MCP settings in each.</p>
