@@ -1,6 +1,6 @@
 {
   "about": "Void is a link-only shelf for things that were vetted and found genuinely valuable, but do not belong in the collection: they are platforms, plugins, dashboards, or infrastructure — not standalone skills — or they duplicate an entry that already exists. Void entries are NOT skills and are never counted anywhere: not in the skills total, not in any category, not in the MCP count, not in tag statistics. Nothing here is vendored; each entry only links to its source. No cap — admission is by merit alone: vetted, genuinely valuable, and not for the main collection. Void never flows into skills.json or mcps.json.",
-  "count": 22,
+  "count": 24,
   "entries": [
     {
       "added": "2026-11-14",
@@ -331,6 +331,36 @@
       "title": "App Store Compliance",
       "why_not_included": "Its nonstandard OpenRoots Agent License 2.3 blocks copying the skill text into this MIT collection, so it is recorded link-only with the licence caveat stated.",
       "why_valuable": "A practical, field-tested map of store-review rejection causes and remedies that agents shipping mobile apps can consult at the source."
+    },
+    {
+      "added": "2026-12-09",
+      "description": "Rust + Bevy render engine: videos, motion graphics, 3D and games as React/TypeScript, rendered on your own GPU.",
+      "license": "FSL-1.1-ALv2 (non-OSI, competing-use restriction)",
+      "name": "raea",
+      "source": {
+        "commit": "27d26c57a3ffadcd32118901d38ee2d2c9321d4e",
+        "repo": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea"
+      },
+      "stars_at_import": 6159,
+      "title": "RAEA",
+      "why_not_included": "FSL-1.1-ALv2 is not OSI and restricts competing use, and upstream calls it unstable especially on Linux/Windows — link-only, like HyperFrames in the same motion cluster.",
+      "why_valuable": "A real, active agent-driven render engine worth watching as it stabilises."
+    },
+    {
+      "added": "2026-12-09",
+      "description": "Multi-agent orchestration meta-harness (formerly Claude Flow): swarms, autonomous workflows, adaptive memory and RAG for Claude Code / Codex / Hermes.",
+      "license": "MIT",
+      "name": "ruflo",
+      "source": {
+        "commit": "5d50375c5d9266dab0ca8b3f59e2675e18c3eecd",
+        "repo": "ruvnet/ruflo",
+        "url": "https://github.com/ruvnet/ruflo"
+      },
+      "stars_at_import": 83654,
+      "title": "Ruflo",
+      "why_not_included": "A platform/harness, not a skill — Void by the Paperclip precedent; reel claims around it are unverified marketing.",
+      "why_valuable": "One of the largest agent-harness projects; a reference point for swarm orchestration patterns."
     }
   ]
 }
