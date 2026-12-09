@@ -1,5 +1,5 @@
 {
-  "count": 9,
+  "count": 10,
   "tools": [
     {
       "access": "Runs locally as a CLI over your repository and writes graph artifacts to disk; no account needed for local use.",
@@ -153,6 +153,23 @@
       "stars_at_import": 3315,
       "title": "Snyk Agent Scan",
       "why": "skillevaluator judges one skill's quality; Agent Scan audits everything already installed — skills and MCP servers — for malicious patterns. The shelf's agent-supply-chain guard, with its data-sharing caveats stated plainly."
+    },
+    {
+      "access": "Runs locally, but sends usage stats and crash reports by default (random ID; no files, paths or prompts per its README) and its installer enables automatic updates — opt out before use if that matters.",
+      "added": "2026-12-09",
+      "description": "Agent plugin/skills that generate CAD parts and assemblies (STEP/STL/GLB via build123d/OpenCASCADE) with manufacturing and stress checks, plus KiCad and URDF/MJCF output.",
+      "kind": "cli",
+      "license": "MIT",
+      "name": "text-to-cad",
+      "paid": false,
+      "source": {
+        "commit": "5765534aa2cc6cf690f930cd89a813baa00a5f34",
+        "repo": "earthtojake/text-to-cad",
+        "url": "https://github.com/earthtojake/text-to-cad"
+      },
+      "stars_at_import": 28363,
+      "title": "Text to CAD",
+      "why": "Prime had no CAD entry anywhere; this is the shelf's physical-design slot — text in, manufacturable parts out, with the telemetry caveat stated plainly."
     }
   ]
 }
