@@ -1,0 +1,27 @@
+{
+  "name": "awesome-gamedev-agent-skills",
+  "title": "Awesome Gamedev Agent Skills",
+  "description": "79 game-development agent skills plus a router, written from the engines' official docs and pinned to specific versions (Godot 4.7.2, Unity 6.3 LTS, Unreal 5.8, Phaser 4.2.1, three.js r187): Godot 16, Unity 9, Unreal 6, web 6, disciplines 15, genres 9, workflows 5. Validator and regression tests included; installs with one command (npx skills add) or the Claude Code plugin.",
+  "why": "Prime had no game-dev coverage at all. Link-only router entry as the pack's entry point — importing all 79 would swamp the collection; pull individual skills from upstream when a project needs them. Reviewed at pin 523eb36 (upstream has since moved).",
+  "category": "development",
+  "source": {
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+    "path": ".",
+    "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
+  },
+  "license": "Apache-2.0",
+  "stars_at_import": 14028,
+  "added": "2026-12-09",
+  "requires": [
+    "Internet access"
+  ],
+  "entry": "link-only",
+  "adapted": false,
+  "adaptations": "",
+  "tags": [
+    "3d",
+    "generative"
+  ],
+  "special": false
+}
