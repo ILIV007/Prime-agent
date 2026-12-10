@@ -1,5 +1,5 @@
 {
-  "count": 150,
+  "count": 153,
   "skills": [
     {
       "adaptations": "Original skill, authored for this repository (Cookbook) by Rick on 2026-12-04 — not imported from upstream. The checklist topics were prompted by a short-form video listing app-performance tips (BreakingBreach reel, 2026-11-01); the video's gated toolkit was never opened, every instruction is written from scratch, and no benchmark figures are copied. source.commit records main's HEAD at authoring time; the skill's own history is this repo's history.",
@@ -1770,6 +1770,32 @@
       "special": false
     },
     {
+      "name": "visualize-issue",
+      "title": "Visualize Issue",
+      "description": "Review a GitHub/GitLab issue and its comments, then render the idea, decisions and open points as one graphical HTML page.",
+      "why": "Issue threads are where decisions hide; this turns one into a glanceable brief with recommendations.",
+      "category": "development",
+      "source": {
+        "repo": "vahidvdn/skills",
+        "url": "https://github.com/vahidvdn/skills",
+        "path": "skills/visualize-issue",
+        "commit": "be73c6d4a49fcd43225e8fdefa029678bd0d8c00"
+      },
+      "license": "MIT",
+      "stars_at_import": 8,
+      "added": "2026-12-10",
+      "requires": [
+        "gh or glab CLI"
+      ],
+      "entry": "full",
+      "adapted": false,
+      "adaptations": "",
+      "tags": [
+        "workflow"
+      ],
+      "special": false
+    },
+    {
       "name": "webapp-testing",
       "title": "webapp-testing",
       "description": "Tests local web apps with Playwright: manages the dev server, drives a real browser, and inspects console, DOM, and screenshots.",
@@ -2673,6 +2699,61 @@
       ],
       "title": "Stickman Video Director",
       "why": "A distinct stickman-video niche the Remotion/GSAP cluster does not cover. Listed link-only: the upstream skill ships a heavy asset library (audio packs, reference images) that does not belong vendored in this collection."
+    },
+    {
+      "name": "to-gif",
+      "title": "To GIF",
+      "description": "Turn a technical concept into an animated LinkedIn infographic (GIF + MP4 + caption) walking one real-world example row by row.",
+      "why": "A tight, example-driven explainer format Prime lacked; deterministic render(t) engine with a worked example to copy.",
+      "category": "media",
+      "source": {
+        "repo": "vahidvdn/skills",
+        "url": "https://github.com/vahidvdn/skills",
+        "path": "skills/to-gif",
+        "commit": "be73c6d4a49fcd43225e8fdefa029678bd0d8c00"
+      },
+      "license": "MIT",
+      "stars_at_import": 8,
+      "added": "2026-12-10",
+      "requires": [
+        "Node.js",
+        "headless Chrome"
+      ],
+      "entry": "full",
+      "adapted": false,
+      "adaptations": "",
+      "tags": [
+        "video",
+        "content"
+      ],
+      "special": false
+    },
+    {
+      "name": "to-jpeg",
+      "title": "To JPEG",
+      "description": "Design a static image (cover, banner, social post) in a brand’s own colours, fonts and logo, rendered to a sharp JPEG with variants.",
+      "why": "Brand-true static visuals from a URL — complements the design guidance skills with an actual render pipeline.",
+      "category": "media",
+      "source": {
+        "repo": "vahidvdn/skills",
+        "url": "https://github.com/vahidvdn/skills",
+        "path": "skills/to-jpeg",
+        "commit": "be73c6d4a49fcd43225e8fdefa029678bd0d8c00"
+      },
+      "license": "MIT",
+      "stars_at_import": 8,
+      "added": "2026-12-10",
+      "requires": [
+        "headless Chrome"
+      ],
+      "entry": "full",
+      "adapted": false,
+      "adaptations": "",
+      "tags": [
+        "content",
+        "design-systems"
+      ],
+      "special": false
     },
     {
       "name": "video",

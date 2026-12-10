@@ -1,0 +1,26 @@
+{
+  "name": "visualize-issue",
+  "title": "Visualize Issue",
+  "description": "Review a GitHub/GitLab issue and its comments, then render the idea, decisions and open points as one graphical HTML page.",
+  "why": "Issue threads are where decisions hide; this turns one into a glanceable brief with recommendations.",
+  "category": "development",
+  "source": {
+    "repo": "vahidvdn/skills",
+    "url": "https://github.com/vahidvdn/skills",
+    "path": "skills/visualize-issue",
+    "commit": "be73c6d4a49fcd43225e8fdefa029678bd0d8c00"
+  },
+  "license": "MIT",
+  "stars_at_import": 8,
+  "added": "2026-12-10",
+  "requires": [
+    "gh or glab CLI"
+  ],
+  "entry": "full",
+  "adapted": false,
+  "adaptations": "",
+  "tags": [
+    "workflow"
+  ],
+  "special": false
+}

@@ -1,0 +1,157 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Circuit Breaker</title>
+<style>
+:root{--bg:#f3f5f9;--card:#fff;--ink:#1b2333;--mute:#5f687a;--line:#d3d9e3;
+--blue:#1f4f8f;--green:#1d8a4b;--green-bg:#e4f4ea;--red:#c8372e;--red-bg:#fbe6e4;--amber:#c27a00;--amber-bg:#fdf0d6;--gray:#e8ebf0}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font:22px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;padding:34px 40px;display:flex;flex-direction:column;gap:16px}
+.title{background:var(--blue);color:#fff;border-radius:18px;padding:18px 28px;display:flex;justify-content:space-between;align-items:center}
+.title h1{font-size:46px;letter-spacing:-.5px}
+.title span{font-size:21px;opacity:.88;text-align:right}
+.panel{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px 20px}
+.states{display:grid;grid-template-columns:1fr 92px 1fr 92px 1fr;align-items:center}
+.st{border:3px solid var(--line);border-radius:14px;padding:10px 12px;text-align:center;color:var(--mute)}
+.st b{display:flex;justify-content:center;align-items:center;gap:10px;font-size:26px}
+.st b i{width:15px;height:15px;border-radius:50%;background:var(--line)}
+.st small{display:block;font-size:18px;margin-top:2px}
+.st.on{color:var(--ink)}
+.st.closed.on{border-color:var(--green);background:var(--green-bg)}.st.closed.on b{color:var(--green)}.st.closed.on i{background:var(--green)}
+.st.open.on{border-color:var(--red);background:var(--red-bg)}.st.open.on b{color:var(--red)}.st.open.on i{background:var(--red)}
+.st.half.on{border-color:var(--amber);background:var(--amber-bg)}.st.half.on b{color:var(--amber)}.st.half.on i{background:var(--amber)}
+.ar{text-align:center;font-size:15px;color:var(--mute);line-height:1.15}
+.ar div{font-size:30px;line-height:1}
+.rules{display:flex;gap:8px;justify-content:center;margin-top:12px}
+.rules span{background:var(--gray);border-radius:99px;padding:4px 12px;font-size:17px;color:var(--mute);white-space:nowrap}
+.rules b{color:var(--ink)}
+
+.rows{flex:1;display:flex;flex-direction:column;gap:10px;position:relative}
+.row{display:grid;grid-template-columns:124px 1fr 112px;gap:16px;align-items:center;background:var(--card);border:2px solid var(--line);border-left:8px solid var(--c);border-radius:14px;padding:12px 16px;position:relative}
+.row.closed{--c:var(--green)}.row.open{--c:var(--red)}.row.half{--c:var(--amber)}
+.when{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.when .t{font-weight:800;font-size:21px;font-variant-numeric:tabular-nums}
+.pill{font-size:15px;font-weight:800;letter-spacing:.04em;padding:3px 10px;border-radius:99px;color:#fff;background:var(--c)}
+.mid{min-width:0;display:flex;flex-direction:column;gap:8px}
+.mid h3{font-size:23px;line-height:1.2}
+.mid h3 span{font-weight:500;color:var(--mute);font-size:19px}
+.win{display:flex;gap:3px;align-items:center;flex-wrap:nowrap}
+.win i{width:27px;height:27px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:17px;color:#fff;flex:none}
+.win .o{background:var(--green)}.win .f{background:var(--red)}
+.win .e{border:2px dashed var(--line)}
+.win .x{background:var(--gray);color:#a1a8b5}
+.win .r{border:2.5px solid var(--red);color:var(--red);font-size:16px}
+.win .p{background:var(--amber)}
+.win .sep{width:3px;height:32px;background:var(--mute);border-radius:2px;margin:0 3px;flex:none}
+.win .more{font-size:19px;color:var(--mute);font-weight:700;margin-left:6px;white-space:nowrap}
+.pct{text-align:right}
+.pct b{display:block;font-size:34px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1}
+.pct .mb{height:8px;border-radius:4px;background:var(--gray);margin-top:8px;position:relative}
+.pct .mb i{display:block;height:100%;border-radius:4px;background:var(--red)}
+.pct .mb::after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.pct small{display:block;font-size:15px;color:var(--mute);margin-top:4px}
+.big{font-size:22px;font-weight:800;color:var(--c);text-align:right;line-height:1.15}
+.tag{position:absolute;right:14px;top:-14px;background:var(--red);color:#fff;font-size:15px;font-weight:800;padding:3px 10px;border-radius:99px;letter-spacing:.03em}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.split .row{grid-template-columns:auto 1fr;gap:12px}
+.note{font-size:17px;color:var(--mute)}
+.bottom{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:12px}.bottom h4{font-size:21px;margin-bottom:6px}.bottom ul{list-style:none;padding:0;font-size:19px;display:flex;flex-direction:column;gap:3px}.y{color:var(--red);font-weight:800}.n{color:var(--green);font-weight:800}
+.rows{flex:none !important}
+.legend{display:flex;gap:18px;justify-content:center;font-size:17px;color:var(--mute);align-items:center}
+.legend .win i{width:20px;height:20px;font-size:12px;border-radius:5px}
+.legend span{display:flex;gap:6px;align-items:center}
+</style></head>
+<body>
+<div class="title"><h1>Circuit Breaker</h1><span>What happens when the service<br>your API calls goes down</span></div>
+
+<div class="panel">
+  <div class="states">
+    <div class="st closed" id="s-closed"><b><i></i>CLOSED</b><small>calls go through</small></div>
+    <div class="ar"><div>→</div>≥ 50 %<br>failed</div>
+    <div class="st open" id="s-open"><b><i></i>OPEN</b><small>calls fail instantly</small></div>
+    <div class="ar"><div>→</div>after<br>30 s</div>
+    <div class="st half" id="s-half"><b><i></i>HALF-OPEN</b><small>one probe call</small></div>
+  </div>
+  <div class="rules"><span>remembers the <b>last 20 calls</b></span><span>judges after <b>10+</b></span><span>opens at <b>50 %</b> failed</span><span>open <b>30 s</b>, then <b>1</b> probe</span></div>
+</div>
+
+<div class="legend">
+  <span><span class="win"><i class="o">✓</i></span>call OK</span>
+  <span><span class="win"><i class="f">✗</i></span>call failed</span>
+  <span><span class="win"><i class="x">✓</i></span>dropped out of the window</span>
+  <span><span class="win"><i class="r">⊘</i></span>turned away</span>
+</div>
+
+<div class="rows" id="rows"></div>
+
+<div class="bottom" id="bottom">
+  <div class="panel"><h4>Counts as a failure?</h4><ul>
+    <li><span class="y">Yes</span> network error · 5xx · timeout</li>
+    <li><span class="n">No</span> 4xx · "not found" · validation error</li>
+    <li class="note">The service is up, it just said no.</li></ul></div>
+  <div class="panel"><h4>Retried?</h4><ul>
+    <li><span class="y">Reads</span> up to 3 tries (200 ms, 1 s)</li>
+    <li><span class="n">Writes</span> once: a resend could charge twice</li>
+    <li class="note">Every try counts in the window.</li></ul></div>
+</div>
+
+<script>
+// Each row: boxes = [kind, isNew]; new boxes pop in one by one.
+const B=(k,n,isNew=false)=>Array.from({length:n},()=>[k,isNew]);
+const ROWS=[
+ {s:'closed',t:'09:00:00',h:'All healthy',d:'12 calls to the payment provider',w:[...B('o',12,true),...B('e',8)],p:[0,0],pt:'0 / 12'},
+ {s:'closed',t:'09:01:00',h:'Provider returns 503',d:'a read, retried: 3 tries, 3 failures',w:[...B('o',12),...B('f',3,true),...B('e',5)],p:[0,20],pt:'3 / 15'},
+ {s:'closed',t:'09:01:02',h:'Two more reads fail',d:'3 tries each · oldest call drops out',w:[...B('x',1,true),'sep',...B('o',11),...B('f',3),...B('f',6,true)],p:[20,45],pt:'9 / 20'},
+ {s:'open',t:'09:01:04',h:'A write fails',d:'1 try only, a resend could charge twice',w:[...B('x',2),'sep',...B('o',10),...B('f',9),...B('f',1,true)],p:[45,50],pt:'10 / 20',tag:'BREAKER OPENS · 1 alert'},
+ {s:'open',t:'+1 … 29 s',h:'Calls fail fast',d:'none reach the provider',w:[...B('r',16,true)],more:'× 40',big:'0 ms<br><small style="font-size:15px;color:var(--mute);font-weight:600">each</small>'},
+ {s:'half',t:'+30 s',h:'One probe goes through',d:'every other call is still turned away',w:[...B('p',1,true),...B('r',8,true)],big:'1 probe'},
+];
+const SPLIT=[
+ {s:'open',h:'Probe fails',d:'open 30 s more, probe again',k:'f'},
+ {s:'closed',h:'Probe succeeds',d:'calls flow normally again',k:'o'},
+];
+const GLYPH={o:'✓',f:'✗',x:'✓',r:'⊘',p:'?',e:''};
+const STEP=0.09, APPEAR=0.35;
+// Timeline: when each row starts and how long it stays the newest.
+let T=0.2;const starts=[];
+ROWS.forEach((r,i)=>{starts.push(T);const n=r.w.filter(b=>b!=='sep'&&b[1]).length;r.revealEnd=APPEAR+n*STEP;T+=r.revealEnd+(i===3?2.6:1.5);});
+const splitStarts=[T,T+1.9];const END=splitStarts[1]+1.2+4.5;
+
+const rowsEl=document.getElementById('rows');
+const els=ROWS.map(r=>{
+  const el=document.createElement('div');el.className='row '+r.s;
+  let k=0;
+  const boxes=r.w.map(b=>b==='sep'?'<span class="sep"></span>':`<i class="${b[0]}" ${b[1]?`data-n="${k++}"`:''}>${GLYPH[b[0]]}</i>`).join('')+(r.more?`<span class="more">${r.more}</span>`:'');
+  const right=r.p?`<div class="pct"><b>0 %</b><div class="mb"><i></i></div><small>${r.pt} failed</small></div>`:`<div class="big">${r.big}</div>`;
+  el.innerHTML=`<div class="when"><span class="t">${r.t}</span><span class="pill">${r.s==='half'?'HALF-OPEN':r.s.toUpperCase()}</span></div>
+  <div class="mid"><h3>${r.h} <span>· ${r.d}</span></h3><div class="win">${boxes}</div></div>${right}${r.tag?`<span class="tag">${r.tag}</span>`:''}`;
+  rowsEl.appendChild(el);return el;});
+const sp=document.createElement('div');sp.className='split';
+sp.innerHTML=SPLIT.map(r=>`<div class="row ${r.s}"><div class="win"><i class="${r.k}" style="width:40px;height:40px;font-size:24px">${GLYPH[r.k]}</i></div><div class="mid" style="gap:2px"><h3>${r.h} → <span style="color:var(--c);font-weight:800;font-size:23px">${r.s.toUpperCase()}</span></h3><div class="note">${r.d}</div></div></div>`).join('');
+rowsEl.appendChild(sp);const spEls=[...sp.children];
+
+const clamp=v=>Math.max(0,Math.min(1,v));
+const ease=v=>1-Math.pow(1-v,3);
+function enter(el,p){el.style.opacity=p;el.style.transform=`translateY(${(1-ease(p))*14}px)`;}
+window.render=function(t){
+  let state='closed';
+  ROWS.forEach((r,i)=>{
+    const el=els[i],lt=t-starts[i];
+    enter(el,clamp(lt/APPEAR));
+    if(lt>=0)state=r.s;
+    el.querySelectorAll('[data-n]').forEach(b=>{const q=clamp((lt-APPEAR-(+b.dataset.n)*STEP)/0.18);b.style.opacity=q;b.style.transform=`scale(${0.4+0.6*ease(q)})`;});
+    if(r.p){const q=ease(clamp((lt-APPEAR)/Math.max(0.3,r.revealEnd-APPEAR)));const v=r.p[0]+(r.p[1]-r.p[0])*q;
+      el.querySelector('.pct b').textContent=Math.round(v)+' %';el.querySelector('.mb i').style.width=v+'%';
+      el.querySelector('.pct b').style.color=v>=50?'var(--red)':'var(--ink)';}
+    const tag=el.querySelector('.tag');
+    if(tag){const q=clamp((lt-r.revealEnd)/0.3);tag.style.opacity=q;tag.style.transform=`scale(${0.6+0.4*ease(q)})`;
+      // a slow red glow on the row that opened the breaker
+      const g=lt>r.revealEnd?(0.5+0.5*Math.sin((lt-r.revealEnd)*Math.PI*1.2)):0;
+      el.style.boxShadow=`0 0 0 ${3+5*g}px rgba(200,55,46,${0.15+0.25*g})`;}
+  });
+  spEls.forEach((el,i)=>{const lt=t-splitStarts[i];enter(el,clamp(lt/APPEAR));if(lt>=0)state=SPLIT[i].s;});
+  ['closed','open','half'].forEach(k=>document.getElementById('s-'+k).classList.toggle('on',k===state));
+};
+window.END=END;
+render(parseFloat(location.hash.slice(1))||END);
+</script>
+</body></html>

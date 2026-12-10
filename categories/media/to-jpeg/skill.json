@@ -1,0 +1,27 @@
+{
+  "name": "to-jpeg",
+  "title": "To JPEG",
+  "description": "Design a static image (cover, banner, social post) in a brand’s own colours, fonts and logo, rendered to a sharp JPEG with variants.",
+  "why": "Brand-true static visuals from a URL — complements the design guidance skills with an actual render pipeline.",
+  "category": "media",
+  "source": {
+    "repo": "vahidvdn/skills",
+    "url": "https://github.com/vahidvdn/skills",
+    "path": "skills/to-jpeg",
+    "commit": "be73c6d4a49fcd43225e8fdefa029678bd0d8c00"
+  },
+  "license": "MIT",
+  "stars_at_import": 8,
+  "added": "2026-12-10",
+  "requires": [
+    "headless Chrome"
+  ],
+  "entry": "full",
+  "adapted": false,
+  "adaptations": "",
+  "tags": [
+    "content",
+    "design-systems"
+  ],
+  "special": false
+}
