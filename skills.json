@@ -1,5 +1,5 @@
 {
-  "count": 153,
+  "count": 154,
   "skills": [
     {
       "adaptations": "Original skill, authored for this repository (Cookbook) by Rick on 2026-12-04 — not imported from upstream. The checklist topics were prompted by a short-form video listing app-performance tips (BreakingBreach reel, 2026-11-01); the video's gated toolkit was never opened, every instruction is written from scratch, and no benchmark figures are copied. source.commit records main's HEAD at authoring time; the skill's own history is this repo's history.",
@@ -639,6 +639,34 @@
       "tags": [
         "generative",
         "design-systems"
+      ],
+      "special": false
+    },
+    {
+      "name": "nano-banana-parallax",
+      "title": "Nano Banana Parallax",
+      "description": "Builds scroll-driven 4K multi-plane 2.5D parallax storytelling sites using Gemini Nano Banana 3 native transparency with Playwright contrast QA.",
+      "why": "Fills the image-generation-driven parallax gap in the design cluster. Caveats: needs a Gemini API key / Nano Banana 3 access (paid usage), not an officially supported Google product, and reference images are uploaded — only feed it images intended for upload and review scripts before running.",
+      "category": "design",
+      "source": {
+        "repo": "google-gemini/demolab",
+        "url": "https://github.com/google-gemini/demolab",
+        "path": "skills/nano-banana-parallax",
+        "commit": "482f4ef68d6faf4daca4443aca7a63d073f8f21d"
+      },
+      "license": "Apache-2.0",
+      "stars_at_import": 6890,
+      "added": "2026-12-10",
+      "requires": [
+        "Gemini API key (paid usage)",
+        "Playwright"
+      ],
+      "entry": "full",
+      "adapted": false,
+      "adaptations": "",
+      "tags": [
+        "generative",
+        "3d"
       ],
       "special": false
     },

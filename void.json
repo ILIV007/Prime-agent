@@ -1,6 +1,6 @@
 {
   "about": "Void is a link-only shelf for things that were vetted and found genuinely valuable, but do not belong in the collection: they are platforms, plugins, dashboards, or infrastructure — not standalone skills — or they duplicate an entry that already exists. Void entries are NOT skills and are never counted anywhere: not in the skills total, not in any category, not in the MCP count, not in tag statistics. Nothing here is vendored; each entry only links to its source. No cap — admission is by merit alone: vetted, genuinely valuable, and not for the main collection. Void never flows into skills.json or mcps.json.",
-  "count": 24,
+  "count": 25,
   "entries": [
     {
       "added": "2026-11-14",
@@ -361,6 +361,21 @@
       "title": "Ruflo",
       "why_not_included": "A platform/harness, not a skill — Void by the Paperclip precedent; reel claims around it are unverified marketing.",
       "why_valuable": "One of the largest agent-harness projects; a reference point for swarm orchestration patterns."
+    },
+    {
+      "added": "2026-12-10",
+      "description": "Turns a single image into a calibrated, physically simulated, relightable 60 fps WebGPU world.",
+      "license": "MIT",
+      "name": "open-scenes",
+      "source": {
+        "commit": "d02d4e110444ad64c0930fad98c2be6a3312b549",
+        "repo": "egeozin/open-scenes",
+        "url": "https://github.com/egeozin/open-scenes"
+      },
+      "stars_at_import": 114,
+      "title": "Open Scenes",
+      "why_not_included": "An application/engine with no SKILL.md — nothing to vendor as a skill, so it is recorded link-only.",
+      "why_valuable": "A striking single-image-to-simulated-world pipeline worth watching as a reference."
     }
   ]
 }
