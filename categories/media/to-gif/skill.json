@@ -1,0 +1,28 @@
+{
+  "name": "to-gif",
+  "title": "To GIF",
+  "description": "Turn a technical concept into an animated LinkedIn infographic (GIF + MP4 + caption) walking one real-world example row by row.",
+  "why": "A tight, example-driven explainer format Prime lacked; deterministic render(t) engine with a worked example to copy.",
+  "category": "media",
+  "source": {
+    "repo": "vahidvdn/skills",
+    "url": "https://github.com/vahidvdn/skills",
+    "path": "skills/to-gif",
+    "commit": "be73c6d4a49fcd43225e8fdefa029678bd0d8c00"
+  },
+  "license": "MIT",
+  "stars_at_import": 8,
+  "added": "2026-12-10",
+  "requires": [
+    "Node.js",
+    "headless Chrome"
+  ],
+  "entry": "full",
+  "adapted": false,
+  "adaptations": "",
+  "tags": [
+    "video",
+    "content"
+  ],
+  "special": false
+}

@@ -194,15 +194,15 @@ categories because provenance, not topic, is its axis.
 ## At a glance
 
 <!-- GENERATED:INDEX:START -->
-**150 skills · 8 categories · 12 link-only**
+**153 skills · 8 categories · 12 link-only**
 
 | Category | Skills | Scope | Page |
 |---|---|---|---|
 | Cookbook | 4 | Original skills written in-house for this collection — recipes distilled from production work, not imported. | [Browse →](categories/cookbook/README.md) |
 | Design | 27 | Visual and interface design: design systems, styling, branding, and generated visuals. | [Browse →](categories/design/README.md) |
-| Development | 45 | Building software: planning, implementation, testing, debugging, and harness workflows. | [Browse →](categories/development/README.md) |
+| Development | 46 | Building software: planning, implementation, testing, debugging, and harness workflows. | [Browse →](categories/development/README.md) |
 | Marketing | 19 | Go-to-market: positioning, copy, content, social, and launches. | [Browse →](categories/marketing/README.md) |
-| Media | 14 | Media production: video creation and editing, motion, and filmmaking craft. | [Browse →](categories/media/README.md) |
+| Media | 16 | Media production: video creation and editing, motion, and filmmaking craft. | [Browse →](categories/media/README.md) |
 | Research | 19 | Finding things out: social-media research, deep research, search, and literature. | [Browse →](categories/research/README.md) |
 | Reverse Engineering | 3 | Understanding compiled and shipped artifacts — and hardening your own against it. | [Browse →](categories/reverse-engineering/README.md) |
 | Security | 19 | Defending systems: secure coding, API testing, threat modeling, and incident readiness. | [Browse →](categories/security/README.md) |
@@ -317,7 +317,7 @@ categories because provenance, not topic, is its axis.
 | [ui-styling](categories/design/ui-styling/) | Builds accessible UIs with shadcn/ui, Radix, and Tailwind, plus canvas-based visual designs. | The practical implementation partner to the design-system rules. | — | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) @ dd9a1b4 |
 | [ui-ux-pro-max](categories/design/ui-ux-pro-max/) | Design intelligence for web, mobile, and desktop UIs, with searchable local data on styles, palettes, font pairings, UX guidelines, and stacks. | Gives interface work a real design database instead of guesswork; the flagship of the design set. | — | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) @ dd9a1b4 |
 
-### [Development](categories/development/README.md) (45)
+### [Development](categories/development/README.md) (46)
 
 | Skill | What it does | Why it's here | Requires | Source |
 |---|---|---|---|---|
@@ -361,6 +361,7 @@ categories because provenance, not topic, is its axis.
 | [using-git-worktrees](categories/development/using-git-worktrees/) | Sets up isolated git worktrees so parallel features, reviews, and experiments never collide in one working tree. | The standard companion to plan-driven work; makes parallel agent work on the owner's repos safe. | Git | [obra/superpowers](https://github.com/obra/superpowers) @ 22f0b46 |
 | [vercel-react-best-practices](categories/development/vercel-react-best-practices/) | Vercel Engineering's React and Next.js performance rules: 70 prioritized guidelines across data fetching, bundles, rendering, and re-renders. | The canonical React performance rulebook; applies to the owner's Next.js work (Eggino) and any React build. | — | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) @ 1a2c79d |
 | [verification-before-completion](categories/development/verification-before-completion/) | Requires fresh evidence (test runs, command output, live checks) before any claim that work is done or fixed. | Encodes the rule that shipped means verified; cheap insurance against false 'done' reports. | — | [obra/superpowers](https://github.com/obra/superpowers) @ 22f0b46 |
+| [visualize-issue](categories/development/visualize-issue/) | Review a GitHub/GitLab issue and its comments, then render the idea, decisions and open points as one graphical HTML page. | Issue threads are where decisions hide; this turns one into a glanceable brief with recommendations. | gh or glab CLI | [vahidvdn/skills](https://github.com/vahidvdn/skills) @ be73c6d |
 | [webapp-testing](categories/development/webapp-testing/) | Tests local web apps with Playwright: manages the dev server, drives a real browser, and inspects console, DOM, and screenshots. | Gives agents a real-browser check for the owner's web apps and artifacts; catches what unit tests cannot see. | Python 3; Playwright; Local dev server | [anthropics/skills](https://github.com/anthropics/skills) @ ca45fc4 |
 | [workers-best-practices](categories/development/workers-best-practices/) | Cloudflare's official best practices for Workers: configuration, runtime patterns, and platform API guidance. | Nearly all of the owner's production code runs on Workers (IVAI, TradeAgent, Proxiv3); this is the vendor's own guidance. | — | [cloudflare/skills](https://github.com/cloudflare/skills) @ 1f2cd0a |
 | [workers-development](categories/development/workers-development/) | Run, inspect, and debug Cloudflare Workers during local development with cf dev, wrangler dev, or the Cloudflare Vite plugin, using Local Explorer to read and seed binding data and query local traces and logs. Also routes production debugging to Workers observability. Use for debugging requests whether or not the project uses Wrangler. | Local dev + debugging with Local Explorer (binding data, traces, logs) and the route from prod debugging to observability — the daily debugging job. | — | [cloudflare/skills](https://github.com/cloudflare/skills) @ cbf893b |
@@ -391,7 +392,7 @@ categories because provenance, not topic, is its axis.
 | [product-marketing](categories/marketing/product-marketing/) | Creates the product-marketing context doc - positioning, audience, ICP, brand voice - that the other marketing skills build on. | The foundation of the marketing set: write the context once, reuse it in every campaign. | — | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) @ 88c79f6 |
 | [social](categories/marketing/social/) | Creates, schedules, and optimizes social media content across the major platforms. | Directly useful for running and growing social and channel presences. | — | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) @ 88c79f6 |
 
-### [Media](categories/media/README.md) (14)
+### [Media](categories/media/README.md) (16)
 
 | Skill | What it does | Why it's here | Requires | Source |
 |---|---|---|---|---|
@@ -407,6 +408,8 @@ categories because provenance, not topic, is its axis.
 | [reel-story](https://github.com/Jenesyx/arta-edit-studio/tree/a4b9345ae3b714fabd9e2808bba78269124605e1/.claude/skills/reel-story) · link-only | From Jenesyx/arta-edit-studio: turns Farsi-first talking-head videos into animated Instagram Reels — this representative skill is the full-screen story format with B-roll and stickers, rendered with HyperFrames from a Whisper transcript, with no burned-in subtitles. The repo also ships the reel-setup and reel-split skills. | A Farsi-first Reels editing workflow, unique in the collection and close to the curator's own content work; link-only while the young repo matures. | Whisper (large-v3); HyperFrames; FFmpeg | [Jenesyx/arta-edit-studio](https://github.com/Jenesyx/arta-edit-studio) @ a4b9345 |
 | [remotion-best-practices](https://github.com/remotion-dev/skills/tree/c7cb2fdcacd134fb2ccb9b7a44f9ffa44e467271/skills/remotion-best-practices) · link-only | Remotion's official best practices for programmatic video in React — markup, animation, captions, maps and interactivity done right. | The motion cluster's one representative: official, actively maintained engine craft, deeper than the video skill's strategy-level coverage; link-only, no license declared. | Remotion project | [remotion-dev/skills](https://github.com/remotion-dev/skills) @ c7cb2fd |
 | [stickman-video-director](https://github.com/kaomei/stickman-video-director/tree/c39778a8cb77a30fe83b57db23711d1ba4850ab8/skills/directing-stickman-videos) · link-only | Directs script-to-video production of animated stickman videos: scene breakdown, validated prompts, reference assets and workflow checks. Use for stickman explainer/story videos. | A distinct stickman-video niche the Remotion/GSAP cluster does not cover. Listed link-only: the upstream skill ships a heavy asset library (audio packs, reference images) that does not belong vendored in this collection. | — | [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) @ c39778a |
+| [to-gif](categories/media/to-gif/) | Turn a technical concept into an animated LinkedIn infographic (GIF + MP4 + caption) walking one real-world example row by row. | A tight, example-driven explainer format Prime lacked; deterministic render(t) engine with a worked example to copy. | Node.js; headless Chrome | [vahidvdn/skills](https://github.com/vahidvdn/skills) @ be73c6d |
+| [to-jpeg](categories/media/to-jpeg/) | Design a static image (cover, banner, social post) in a brand’s own colours, fonts and logo, rendered to a sharp JPEG with variants. | Brand-true static visuals from a URL — complements the design guidance skills with an actual render pipeline. | headless Chrome | [vahidvdn/skills](https://github.com/vahidvdn/skills) @ be73c6d |
 | [video](categories/media/video/) | Guides AI and programmatic video production: avatars, demos, explainers, and generation pipelines. | Video is the highest-reach format; this maps the current tool landscape into workflows. | — | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) @ 88c79f6 |
 | [voicestudio](categories/media/voicestudio/) | Drives a locally running VoiceStudio backend (REST API or MCP): text-to-speech with saved or designed voices, voice cloning, transcription, and automated dubbing or narration workflows. | The collection's only voice skill: local-first speech generation and cloning, no cloud TTS account — nothing else in Prime-agent makes or processes spoken audio. | VoiceStudio backend running locally (localhost:3900) | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) @ c88bf70 |
 

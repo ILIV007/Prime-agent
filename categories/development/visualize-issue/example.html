@@ -1,0 +1,342 @@
+<title>Shipping Speed by Membership</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root{
+  --bg:#f6f5f2;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#dedcd6;
+  --blue:#2f6fde;--blue-bg:#e8f0fd;--green:#1f8a4c;--green-bg:#e4f4ea;
+  --amber:#b26b00;--amber-bg:#fdf1dc;--red:#c23b33;--red-bg:#fbe6e4;--gray-bg:#efeeea;--pb:#fdf3f2;--sb:#eef7f1;--qb:#eef3fd;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#161618;--card:#202023;--ink:#ececee;--mute:#9a9aa0;--line:#35353a;
+  --blue:#7aa7ff;--blue-bg:#1d2a44;--green:#5cc98a;--green-bg:#17301f;
+  --amber:#f0b45a;--amber-bg:#3a2c14;--red:#ff8178;--red-bg:#3d1c1a;--gray-bg:#2a2a2e;--pb:#251918;--sb:#15231a;--qb:#161e2e;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#161618;--card:#202023;--ink:#ececee;--mute:#9a9aa0;--line:#35353a;
+  --blue:#7aa7ff;--blue-bg:#1d2a44;--green:#5cc98a;--green-bg:#17301f;
+  --amber:#f0b45a;--amber-bg:#3a2c14;--red:#ff8178;--red-bg:#3d1c1a;--gray-bg:#2a2a2e;--pb:#251918;--sb:#15231a;--qb:#161e2e;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+main{max-width:1440px;margin:0 auto;padding-block:24px 48px;padding-left:max(clamp(16px,3vw,40px),env(safe-area-inset-left,0px));padding-right:max(clamp(16px,3vw,40px),env(safe-area-inset-right,0px))}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:40px 0 12px}
+.sub{color:var(--mute);margin:0 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px}
+.p-blue{background:var(--blue-bg);color:var(--blue)}
+.p-green{background:var(--green-bg);color:var(--green)}
+.p-amber{background:var(--amber-bg);color:var(--amber)}
+.p-red{background:var(--red-bg);color:var(--red)}
+.p-gray{background:var(--gray-bg);color:var(--mute)}
+code{background:var(--gray-bg);padding:1px 5px;border-radius:4px;font-size:13px}
+
+/* problem strip */
+.strip{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.step{flex:1 1 180px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center}
+.step b{display:block;font-size:14px}
+.step span{font-size:13px;color:var(--mute)}
+.arrow{color:var(--mute);font-size:20px}
+.step.bad{border-color:var(--red);background:var(--red-bg)}
+
+/* flow */
+.flow{display:flex;flex-direction:column;align-items:center;gap:0}
+.node{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;text-align:center;max-width:420px}
+.q{border:2px solid var(--blue)}
+.v{width:2px;height:22px;background:var(--line)}
+.branches{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;margin-top:0}
+.branch{display:flex;flex-direction:column;gap:8px}
+.branch .lbl{font-size:12px;font-weight:700;text-align:center;color:var(--mute)}
+.res{border-radius:10px;padding:12px;font-size:14px}
+.res h3{margin:0 0 6px;font-size:15px}
+.res ul{margin:0;padding-left:18px}
+.res.c1{background:var(--green-bg);border:1px solid var(--green)}
+.res.c2{background:var(--blue-bg);border:1px solid var(--blue)}
+.res.c3{background:var(--gray-bg);border:1px dashed var(--mute)}
+@media (max-width:720px){.branches{grid-template-columns:1fr}}
+
+/* bars */
+.bar-row{display:grid;grid-template-columns:170px 1fr 60px;gap:10px;align-items:center;margin:10px 0}
+.bar{height:22px;border-radius:6px;background:var(--gray-bg);overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--mute);margin-top:8px;flex-wrap:wrap}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+@media (max-width:560px){.bar-row{grid-template-columns:1fr 50px}.bar-row .name{grid-column:1/-1}}
+
+/* answers */
+.ans .num{font-size:12px;font-weight:700;color:var(--mute)}
+.ans .qq{background:var(--gray-bg);border-radius:8px;padding:8px 10px;font-size:13px;margin:8px 0 10px}
+.ans .qq b{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+.ans h4{margin:4px 0 6px;font-size:15px}
+.ans .say{border-left:3px solid var(--blue);padding-left:10px;font-style:italic;margin:8px 0;color:var(--ink)}
+.ans p{margin:0;font-size:14px;color:var(--mute)}
+
+/* dropdown mock */
+.dd{border:1px solid var(--line);border-radius:8px;overflow:hidden;font-size:13px;background:var(--card)}
+.dd div{padding:7px 10px;border-top:1px solid var(--line)}
+.dd div:first-child{border-top:0;background:var(--gray-bg);font-weight:600}
+.dd .sel{background:var(--blue-bg)}
+
+.scope{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:560px){.scope{grid-template-columns:1fr}}
+.scope .card h3{margin:0 0 6px}
+.op{display:grid;grid-template-columns:44px 1fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:12px}
+.op>div{min-width:0}
+.op .n{display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;background:var(--gray-bg);color:var(--mute)}
+.op .q,.op .r{padding:14px 16px;font-size:14px}
+.op .r{background:var(--green-bg);border-left:1px solid var(--line)}
+.op .tag{display:block;font-size:12px;font-weight:700;color:var(--mute);margin-bottom:4px;text-transform:uppercase;letter-spacing:.04em}
+.op .r .tag{color:var(--green)}
+.op h4{margin:0 0 6px;font-size:15px}
+.op p{margin:0}
+.op .why{font-size:13px;color:var(--mute);margin-top:8px}
+.op.risk{border:2px solid var(--red)}
+.op.risk .n{background:var(--red-bg);color:var(--red)}
+.op.risk .q .tag{color:var(--red)}
+@keyframes pulse-red{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--red) 55%,transparent)}50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--red) 0%,transparent)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+.step.bad{animation:pulse-red 2s ease-in-out infinite}
+.step.bad ~ .step.bad{animation-delay:1s}
+.op.risk{animation:pulse-red 2.4s ease-in-out infinite}
+.arrow{display:inline-block;animation:nudge 1.6s ease-in-out infinite}
+.live{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:6px;vertical-align:1px;animation:blink 1.2s ease-in-out infinite}
+.res.c1 li:last-child,.res.c2 li:last-child{animation:blink 2.4s ease-in-out infinite}
+.ic{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px;flex:none;margin-right:6px}
+.ic-lg{display:block;width:30px;height:30px;margin:0 auto 6px;stroke:var(--mute);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.step.bad .ic-lg{stroke:var(--red)}
+h2{display:flex;align-items:center}
+h2 .ic{width:16px;height:16px;margin-right:8px}
+.res.c1 .ic{color:var(--green)}.res.c2 .ic{color:var(--blue)}.res.c3 .ic{color:var(--mute)}
+.ans h4 .ic{color:var(--blue)}
+.op .r .tag .ic{width:14px;height:14px;vertical-align:-2px;margin-right:4px}
+
+.toc{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.toc a{display:flex;gap:12px;align-items:flex-start;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:12px;padding:14px 16px}
+.toc a:hover,.toc a:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.toc b{display:block;font-size:16px}
+.toc span.t{font-size:13px;color:var(--mute)}
+.bn{flex:none;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--c);color:var(--card);font-weight:800;font-size:18px}
+.band{--c:var(--blue);background:var(--bb);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:16px;padding:22px clamp(16px,2.5vw,32px) 26px;margin-top:32px;scroll-margin-top:12px}
+.b-problem{--c:var(--red);--bb:var(--pb)}.b-solution{--c:var(--green);--bb:var(--sb)}.b-questions{--c:var(--blue);--bb:var(--qb)}
+.toc .t1{--c:var(--red)}.toc .t2{--c:var(--green)}.toc .t3{--c:var(--blue)}
+.band-h{display:flex;gap:14px;align-items:center;margin-bottom:6px}
+.band-h .bn{width:44px;height:44px;font-size:22px}
+.band-h .k{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.band-h h2.bt{all:unset;display:block;font-size:24px;font-weight:700;color:var(--ink);text-wrap:balance}
+.band-h p{margin:2px 0 0;color:var(--mute)}
+.band > h2:first-of-type{margin-top:20px}
+@media (max-width:720px){.toc{grid-template-columns:1fr}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.op-head{display:grid;grid-template-columns:44px 1fr 1fr;font-size:12px;font-weight:700;color:var(--mute);margin-bottom:6px;text-transform:uppercase;letter-spacing:.06em}
+.op-head span{padding:0 16px}
+@media (max-width:720px){.op,.op-head{grid-template-columns:36px 1fr}.op .r{grid-column:2;border-left:0;border-top:1px solid var(--line)}.op .n{grid-row:span 2}.op-head span:last-child{display:none}}
+</style>
+<main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 11v2M13 17v2"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4M12 17h.01"/></symbol><symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></symbol><symbol id="i-chevron" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m8 10 4 4 4-4"/></symbol><symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></symbol><symbol id="i-minus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></symbol><symbol id="i-split" viewBox="0 0 24 24"><path d="M16 3h5v5M8 3H3v5M12 22v-8.3a4 4 0 0 0-1.17-2.87L3 3M15 9l6-6"/></symbol><symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></symbol></svg>
+  <p class="sub">Issue #212 · fictional example · WMS = warehouse management system</p>
+  <h1>Pick an order's shipping speed from the customer's membership</h1>
+  <p class="sub">When the mobile app sends an order to the WMS, its shipping speed (and membership link) should come from the customer's <b>membership</b>, not a hard-coded value.</p>
+
+  <nav class="toc" aria-label="Sections">
+    <a class="t1" href="#problem"><span class="bn">1</span><span><b>Problem</b><span class="t">App orders get "Express"; the WMS blanks it when a membership without express is attached.</span></span></a>
+    <a class="t2" href="#solution"><span class="bn">2</span><span><b>Solution</b><span class="t">Take the speed from the customer's membership and link that membership. App orders only.</span></span></a>
+    <a class="t3" href="#questions"><span class="bn">3</span><span><b>Questions &amp; messages</b><span class="t">Maya's 4 answers, then 4 open points with a recommendation each.</span></span></a>
+  </nav>
+<section class="band b-problem" id="problem">
+  <header class="band-h"><span class="bn">1</span><div><div class="k">Problem</div><h2 class="bt">The shipping speed vanishes in the WMS (#187)</h2><p>Why app orders lose their shipping speed today, and what it costs.</p></div></header>
+
+  <div class="grid g2">
+    <div class="card">
+      <b><svg class="ic" aria-hidden="true"><use href="#i-db"/></svg>1 · The WMS has two kinds of shipping speed</b>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+        <div class="res c2" style="flex:1 1 150px"><span class="pill p-blue">Member speeds</span><p style="margin:6px 0 0;font-size:13px">"Express (24 h)"<br>"Priority (48 h)"</p><p style="margin:6px 0 0;font-size:12px;color:var(--mute)">flag <code>membersOnly: true</code></p></div>
+        <div class="res c3" style="flex:1 1 150px"><span class="pill p-gray">Normal speeds</span><p style="margin:6px 0 0;font-size:13px">Standard, Economy, Pickup</p></div>
+      </div>
+    </div>
+    <div class="card">
+      <b><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg>2 · The rule the WMS enforces</b>
+      <p style="margin:10px 0 0;font-size:14px">An order may only carry a <b>member speed</b> if its customer has a membership with a <code>shippingSpeed</code> filled in.</p>
+      <p style="margin:8px 0 0;font-size:14px">Otherwise the speed dropdown shows <b>only the normal speeds</b>.</p>
+      <p class="sub" style="margin:8px 0 0;font-size:13px">Sample: 98 of 120 memberships have no shippingSpeed.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:12px">
+    <b><svg class="ic" aria-hidden="true"><use href="#i-ticket"/></svg>3 · What happens to an order placed in the app (reproduced on order 50418)</b>
+    <div class="strip" style="margin-top:12px">
+      <div class="step"><svg class="ic-lg" aria-hidden="true"><use href="#i-phone"/></svg><b>① Placed in the app</b><span>API hard-codes <b>Express</b> (a member speed) + ship by = now + 24 h</span></div>
+      <div class="arrow">→</div>
+      <div class="step"><svg class="ic-lg" aria-hidden="true"><use href="#i-user"/></svg><b>② Staff open it in the WMS</b><span>attach the customer's membership, e.g. to apply its discount</span></div>
+      <div class="arrow">→</div>
+      <div class="step bad"><svg class="ic-lg" aria-hidden="true"><use href="#i-alert"/></svg><b><span class="live"></span>③ Speed field blanks</b><span>membership has no shippingSpeed → only normal speeds allowed → Express is not in the list</span></div>
+      <div class="arrow">→</div>
+      <div class="step bad"><svg class="ic-lg" aria-hidden="true"><use href="#i-ban"/></svg><b>④ Save is blocked</b><span>speed is required → staff must re-pick one by hand (e.g. "Standard")</span></div>
+    </div>
+  </div>
+
+  <div class="grid g2" style="margin-top:12px">
+    <div class="card">
+      <b><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>The cost</b>
+      <ul style="margin:8px 0 0;padding-left:18px;font-size:14px">
+        <li>Staff re-set the speed on <b>every</b> app order they touch</li>
+        <li>Express = 24-hour promise → every app order is <b>late a day after it is placed</b></li>
+        <li>~300 open orders still on Express, waiting to blank</li>
+      </ul>
+    </div>
+    <div class="card">
+      <b><svg class="ic" aria-hidden="true"><use href="#i-split"/></svg>Two ways out</b>
+      <ul style="margin:8px 0 0;padding-left:18px;font-size:14px">
+        <li><span class="pill p-gray">#187</span> Default to a normal speed (Express → Standard). <i>But</i> Maya wants Express kept for members.</li>
+        <li><span class="pill p-green">#212</span> Take the speed <b>from the membership</b> and link <b>that</b> membership → the speed matches the membership, so nothing blanks, <i>once</i> the memberships have a shippingSpeed filled in.</li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+
+<section class="band b-solution" id="solution">
+  <header class="band-h"><span class="bn">2</span><div><div class="k">Solution</div><h2 class="bt">Shipping speed comes from the membership</h2><p>Three customer cases, what the WMS offers, who is affected, and the scope.</p></div></header>
+  <h2><svg class="ic" aria-hidden="true"><use href="#i-split"/></svg>The new rule (app orders only)</h2>
+  <div class="card">
+    <div class="flow">
+      <div class="node"><svg class="ic" aria-hidden="true"><use href="#i-ticket"/></svg>An app order is placed for customer X</div>
+      <div class="v"></div>
+      <div class="node q"><b><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg>Which active memberships does X have?</b></div>
+      <div class="v"></div>
+      <div class="branches">
+        <div class="branch">
+          <div class="lbl">ONE MEMBERSHIP, "PRIMARY" TICKED</div>
+          <div class="res c1">
+            <h3><span class="pill p-green">Case 1</span> <svg class="ic" aria-hidden="true"><use href="#i-file"/></svg>Primary membership</h3>
+            <ul>
+              <li>Speed = that membership's <code>shippingSpeed</code></li>
+              <li>Empty? → default <b>Express</b>; support fills the memberships in the WMS</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg>Link order to this membership</li>
+            </ul>
+          </div>
+        </div>
+        <div class="branch">
+          <div class="lbl">SEVERAL MEMBERSHIPS, NONE TICKED</div>
+          <div class="res c2">
+            <h3><span class="pill p-blue">Case 2</span> <svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg>Customer chooses</h3>
+            <ul>
+              <li>Dropdown at checkout: speed + membership name</li>
+              <li>Speed = picked membership's speed</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg>Link order to picked membership</li>
+            </ul>
+          </div>
+        </div>
+        <div class="branch">
+          <div class="lbl">ONE MEMBERSHIP, NOT TICKED</div>
+          <div class="res c3">
+            <h3><span class="pill p-gray">Neither</span> <svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg>Unchanged</h3>
+            <ul>
+              <li>Do <b>not</b> treat it as primary</li>
+              <li>Keep today's behaviour</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid g2" style="margin-top:12px">
+    <div class="card">
+      <b><svg class="ic" aria-hidden="true"><use href="#i-db"/></svg>In the WMS</b>
+      <p class="sub" style="margin:6px 0 0">"Primary" checkbox = <code>isPrimary</code><br>"Shipping speed" = <code>shippingSpeed</code><br>Both readable via the API.</p>
+    </div>
+    <div class="card">
+      <b><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg>Case 2 dropdown (sketch)</b>
+      <div class="dd" style="margin-top:8px">
+        <div>Shipping speed for this order</div>
+        <div class="sel">Express (24 h) · Gold membership</div>
+        <div>Priority (48 h) · Family membership</div>
+      </div>
+    </div>
+  </div>
+
+  <h2><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>Who is affected (120 customers with an active membership)</h2>
+  <div class="card">
+    <div class="bar-row"><div class="name">Case 1 · primary ticked</div><div class="bar"><i style="width:8.3%;background:var(--green)"></i><i style="width:58.3%;background:var(--amber)"></i></div><div>80</div></div>
+    <div class="bar-row"><div class="name">Case 2 · several, none ticked</div><div class="bar"><i style="width:2.5%;background:var(--green)"></i><i style="width:4.2%;background:var(--amber)"></i></div><div>8</div></div>
+    <div class="bar-row"><div class="name">Neither · one, not ticked</div><div class="bar"><i style="width:7.5%;background:var(--green)"></i><i style="width:19.2%;background:var(--amber)"></i></div><div>32</div></div>
+    <div class="legend"><span style="--c:var(--green)">shipping speed filled in on membership</span><span style="--c:var(--amber)">shipping speed empty</span></div>
+    <p class="sub" style="margin:10px 0 0;font-size:13px">70 of 80 Case-1 memberships have no speed yet → they fall back to Express until support fills them. For 14 Case-1 customers the app currently links a different membership than the primary one.</p>
+  </div>
+
+</section>
+
+<section class="band b-questions" id="questions">
+  <header class="band-h"><span class="bn">3</span><div><div class="k">Questions &amp; messages</div><h2 class="bt">What Maya answered, and what is still open</h2><p>Each answer next to its question, then open points paired with a recommendation.</p></div></header>
+  <h2><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>Maya's answers (product owner)</h2>
+  <div class="grid g4">
+    <div class="card ans">
+      <div class="num">Q1 · NO SPEED ON MEMBERSHIP</div>
+      <div class="qq"><b>We asked</b>70 of the 80 Case-1 customers have a primary membership with an empty shipping speed. Which speed should their orders get? Or will support fill in the speed on those memberships first?</div>
+      <h4><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Support fills it; default Express</h4>
+      <div class="say">"Support will fill in the speed. Default stays Express, as it was."</div>
+      <p>Fallback stays Express, not Standard.</p>
+    </div>
+    <div class="card ans">
+      <div class="num">Q2 · LINK THE MEMBERSHIP</div>
+      <div class="qq"><b>We asked</b>Should the app link the order to the chosen membership (the primary one in Case 1, the customer's pick in Case 2)? That is what stops the speed from vanishing.</div>
+      <h4><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg>Yes, link it</h4>
+      <div class="say">"Linking the order to the primary or chosen membership would be great!"</div>
+      <p>Replaces "first active membership", and stops the speed vanishing.</p>
+    </div>
+    <div class="card ans">
+      <div class="num">Q3 · ONE MEMBERSHIP, NOT TICKED</div>
+      <div class="qq"><b>We asked</b>32 customers have a single membership without "primary" ticked. Should we use it like a primary membership?</div>
+      <h4><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg>Leave as before</h4>
+      <div class="say">"No, leave that as before, please."</div>
+      <p>32 customers: no new logic.</p>
+    </div>
+    <div class="card ans">
+      <div class="num">Q4 · SCOPE</div>
+      <div class="qq"><b>We asked</b>App orders only, or phone orders taken by staff too? Both use the same membership logic.</div>
+      <h4><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>App orders only</h4>
+      <div class="say">"Phone orders are often gifts or bulk orders shipped on other terms."</div>
+      <p>The staff order screen keeps its own logic.</p>
+    </div>
+  </div>
+
+  <h2><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg>Scope at a glance</h2>
+  <div class="scope">
+    <div class="card"><h3><span class="pill p-green">Changes</span> <svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Mobile app</h3><p class="sub" style="margin:0">Speed from membership, membership link, Case-2 dropdown at checkout.</p></div>
+    <div class="card"><h3><span class="pill p-gray">Unchanged</span> <svg class="ic" aria-hidden="true"><use href="#i-user"/></svg>Staff order screen</h3><p class="sub" style="margin:0">Phone orders may ship on other terms.</p></div>
+  </div>
+
+  <h2><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg>Open points and recommendations</h2>
+  <div class="op-head"><span></span><span>Open point</span><span>Recommendation</span></div>
+
+  <div class="op risk">
+    <div class="n">1</div>
+    <div class="q"><span class="tag"><span class="live"></span>Most important</span><h4>Does answer 1 bring the bug back?</h4><p>Default Express (a member speed) on a linked membership with no shippingSpeed is exactly the #187 condition. For the 70 Case-1 customers the speed will probably still blank until their membership is filled in.</p></div>
+    <div class="r"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg>Recommendation</span><h4>Fill the memberships first</h4><p>Support fills in the shippingSpeed on those 70 memberships <b>before release</b>. The fix takes effect membership by membership, once each is filled.</p></div>
+  </div>
+
+  <div class="op">
+    <div class="n">2</div>
+    <div class="q"><span class="tag">Case 2 with empty speeds</span><h4>Show memberships without a speed in the dropdown?</h4><p>Only 3 of the 8 Case-2 customers have a speed filled in.</p></div>
+    <div class="r"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg>Recommendation</span><h4>List only memberships with a speed</h4><p>Hide the rest. If zero or one remains, skip the dropdown and use the default or that one membership.</p><p class="why">A membership without a speed has nothing to choose, and the issue asks the customer to pick a speed.</p></div>
+  </div>
+
+  <div class="op">
+    <div class="n">3</div>
+    <div class="q"><span class="tag">"As before" for the 32</span><h4>Today's behaviour can still blank the speed</h4><p>It means Express plus the first active membership link.</p></div>
+    <div class="r"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg>Recommendation</span><h4>Accept it, change nothing</h4><p>No new logic for these customers. If their speed blanks, that belongs to #187, not this issue.</p></div>
+  </div>
+
+  <div class="op">
+    <div class="n">4</div>
+    <div class="q"><span class="tag">The #187 fix</span><h4>Default Express → Standard contradicts answer 1</h4><p>And members would lose the speed they pay for.</p></div>
+    <div class="r"><span class="tag"><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg>Recommendation</span><h4>Drop it</h4><p>Keep the useful part of #187 as a separate change: hide member speeds on the staff screen for customers without a membership.</p></div>
+  </div>
+</section>
+</main>
