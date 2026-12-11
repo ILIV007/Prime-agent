@@ -195,12 +195,12 @@ categories because provenance, not topic, is its axis.
 ## At a glance
 
 <!-- GENERATED:INDEX:START -->
-**155 skills · 8 categories · 12 link-only**
+**156 skills · 8 categories · 12 link-only**
 
 | Category | Skills | Scope | Page |
 |---|---|---|---|
 | Cookbook | 4 | Original skills written in-house for this collection — recipes distilled from production work, not imported. | [Browse →](categories/cookbook/README.md) |
-| Design | 29 | Visual and interface design: design systems, styling, branding, and generated visuals. | [Browse →](categories/design/README.md) |
+| Design | 30 | Visual and interface design: design systems, styling, branding, and generated visuals. | [Browse →](categories/design/README.md) |
 | Development | 46 | Building software: planning, implementation, testing, debugging, and harness workflows. | [Browse →](categories/development/README.md) |
 | Marketing | 19 | Go-to-market: positioning, copy, content, social, and launches. | [Browse →](categories/marketing/README.md) |
 | Media | 16 | Media production: video creation and editing, motion, and filmmaking craft. | [Browse →](categories/media/README.md) |
@@ -286,12 +286,13 @@ categories because provenance, not topic, is its axis.
 | [telegram-bot-workers](categories/cookbook/telegram-bot-workers/) | Build production Telegram bots on Cloudflare Workers with the raw Bot API: secure webhooks, entity-based formatting, Rich Messages, edit-in-place menus, and KV state discipline. | The house recipe behind a working fleet of Telegram bots (channel AI, admin publisher, market poster, prompt optimizer). Every other bot skill out there assumes Python or a framework; this one covers the raw-API-on-Workers pattern those bots actually run on. | — | [ILIV007/Prime-agent](https://github.com/ILIV007/Prime-agent) @ 0ea9096 |
 | [xdesign-export-builder](categories/cookbook/xdesign-export-builder/) | Build a working Telegram bot from an xDesign export zip: read spec.json as the source of truth, turn its steps into a state machine, and implement it on Cloudflare Workers or any webhook bot stack. | The design half of bot building had no skill: designers can now draw a bot in xDesign's no-code editor and an agent can implement it faithfully from the export, step for step, without re-deciding anything — the first skill that treats a bot design file as a build contract. | — | [Sir-MmD/xdesign](https://github.com/Sir-MmD/xdesign) @ 7ed1da0 |
 
-### [Design](categories/design/README.md) (29)
+### [Design](categories/design/README.md) (30)
 
 | Skill | What it does | Why it's here | Requires | Source |
 |---|---|---|---|---|
 | [algorithmic-art](categories/design/algorithmic-art/) | Creates generative art with p5.js: seeded algorithms, flow fields, and particle systems delivered as interactive HTML pieces. | The distinctive one in Anthropic's set: real generative-art capability, not another text workflow; useful for visuals and covers. | — | [anthropics/skills](https://github.com/anthropics/skills) @ ca45fc4 |
 | [anatomy](categories/design/anatomy/) | Builds crafted, interactive isometric SVG figures that explain a technical idea as a physical machine, with worked examples and a geometry-audit kit. | Precise technical illustration as explanation — a capability neither the generative-art skill nor the UI set covers. | Node 20.10+; Chrome/Chromium | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) @ 1482e84 |
+| [archify](categories/design/archify/) | Create validated architecture, workflow, sequence, data-flow, lifecycle, ERD, class, tree, timeline and waterfall diagrams as explorable standalone HTML (dark/light, PNG/SVG/WebM export) from typed-JSON specs, with repo-backed Architecture Diagnosis (coupling, cycles, hotspots; JS/TS, Python, Java, Go, Rust, C/C++), Story video (1080p) and PR walkthroughs via companion skill archify-pr. Local Node CLI (validate/deliver/finalize/browser-check gates). | The second diagramming skill alongside diagram-design: diagram-design covers 45 types with brand-token theming and draw.io/Excalidraw import; Archify's distinct value is validated-JSON specs with a layout/browser-check pipeline, Architecture Diagnosis, Story video and PR walkthroughs. Licence Apache-2.0 (a LICENSE-MIT file also ships in the repo). Caveats: requires Node 18+ and Chrome/Chromium for the browser-check gate; finalize includes a bounded update check (documented in SKILL.md, not verified in CLI source); third-party online services/paid plans are separate providers — the core skill is free, no credits. Companion archify-pr ships upstream in the same repo. | Node.js 18+; Chrome/Chromium (browser-check gate) | [tt-a1i/archify](https://github.com/tt-a1i/archify) @ 528adc4 |
 | [banner-design](categories/design/banner-design/) | Designs banners for social, ads, website heroes, and print, with multiple art-direction options. | Banners and covers are a recurring need for channels and launches. | — | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) @ dd9a1b4 |
 | [blender-web-3d](categories/design/blender-web-3d/) | Drives Blender headless or via MCP to build, modify, render, and optimize 3D models, then publishes them as fast Three.js/Next.js web experiences with modern color, shader, and compression pipelines. | The only Blender-to-web pipeline in the collection: real 3D asset craft with optimization and deploy covered, plus a runnable demo to start from. | Blender 4.x/5.x; Node.js 20+ | [czlonkowski/blender-web-3d-skill](https://github.com/czlonkowski/blender-web-3d-skill) @ 858762f |
 | [brand](categories/design/brand/) | Brand voice, visual identity, messaging frameworks, and consistency checks for branded content. | Keeps channel and product visuals and tone recognizably on-brand. | — | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) @ dd9a1b4 |

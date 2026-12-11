@@ -1,5 +1,5 @@
 {
-  "count": 155,
+  "count": 156,
   "skills": [
     {
       "adaptations": "Original skill, authored for this repository (Cookbook) by Rick on 2026-12-04 — not imported from upstream. The checklist topics were prompted by a short-form video listing app-performance tips (BreakingBreach reel, 2026-11-01); the video's gated toolkit was never opened, every instruction is written from scratch, and no benchmark figures are copied. source.commit records main's HEAD at authoring time; the skill's own history is this repo's history.",
@@ -144,6 +144,34 @@
         "generative"
       ],
       "special": true
+    },
+    {
+      "name": "archify",
+      "title": "Archify",
+      "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle, ERD, class, tree, timeline and waterfall diagrams as explorable standalone HTML (dark/light, PNG/SVG/WebM export) from typed-JSON specs, with repo-backed Architecture Diagnosis (coupling, cycles, hotspots; JS/TS, Python, Java, Go, Rust, C/C++), Story video (1080p) and PR walkthroughs via companion skill archify-pr. Local Node CLI (validate/deliver/finalize/browser-check gates).",
+      "why": "The second diagramming skill alongside diagram-design: diagram-design covers 45 types with brand-token theming and draw.io/Excalidraw import; Archify's distinct value is validated-JSON specs with a layout/browser-check pipeline, Architecture Diagnosis, Story video and PR walkthroughs. Licence Apache-2.0 (a LICENSE-MIT file also ships in the repo). Caveats: requires Node 18+ and Chrome/Chromium for the browser-check gate; finalize includes a bounded update check (documented in SKILL.md, not verified in CLI source); third-party online services/paid plans are separate providers — the core skill is free, no credits. Companion archify-pr ships upstream in the same repo.",
+      "category": "design",
+      "source": {
+        "repo": "tt-a1i/archify",
+        "url": "https://github.com/tt-a1i/archify",
+        "path": "archify",
+        "commit": "528adc47b50aae0bc4bf04fe1e6c1c3c465b6e45"
+      },
+      "license": "Apache-2.0",
+      "stars_at_import": 107659,
+      "added": "2026-12-11",
+      "requires": [
+        "Node.js 18+",
+        "Chrome/Chromium (browser-check gate)"
+      ],
+      "entry": "full",
+      "adapted": false,
+      "adaptations": "",
+      "tags": [
+        "design-systems",
+        "workflow"
+      ],
+      "special": false
     },
     {
       "name": "banner-design",
