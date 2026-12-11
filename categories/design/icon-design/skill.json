@@ -1,0 +1,24 @@
+{
+  "name": "icon-design",
+  "title": "Icon Design",
+  "description": "Work with existing icon systems or create a custom family: match an app's icons, fix misaligned toolbar icons, audit inconsistent SVGs, or draw crisp custom sets from scratch — with a zero-dependency Python checker for matching, fixing and auditing existing SVG libraries, including dark mode.",
+  "why": "Complementary to draw-icons (which generates a custom set from icons.yaml DNA) and the link-only kubai-icons: this audits and matches what already exists before drawing anything new.",
+  "category": "design",
+  "source": {
+    "repo": "Jaksenc/icon-design",
+    "url": "https://github.com/Jaksenc/icon-design",
+    "path": "skills/icon-design",
+    "commit": "da41f91f2d72e467571eb4332a8c0d113279b795"
+  },
+  "license": "MIT",
+  "stars_at_import": 284,
+  "added": "2026-12-11",
+  "requires": [],
+  "entry": "full",
+  "adapted": false,
+  "adaptations": "",
+  "tags": [
+    "design-systems"
+  ],
+  "special": false
+}
