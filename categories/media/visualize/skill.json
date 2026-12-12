@@ -1,0 +1,29 @@
+{
+  "name": "visualize",
+  "title": "Visualize",
+  "description": "Build interactive, voice-guided visual explanations: topics route to a Three.js matte-clay 3D CAD engine (physical objects, machines, devices) or a 2D tactile conceptual studio (algorithms, protocols, ML, math, finance), wrapped in a cinema-minimal player with Kokoro voiceover, headless-Chrome visual QA and dual fresh-context verification. Outputs a standalone offline HTML page.",
+  "why": "Fills the visual-explanation gap in Media — Archify does validated diagrams, nano-banana-parallax does image-gen storytelling; neither does voice-guided 3D/2D concept explanations with physics verification. Adapted import: upstream gallery/ (60M of rendered lessons) excluded; examples/ kept because the skill reads flagship scenes from it.",
+  "category": "media",
+  "source": {
+    "repo": "Aaryan1524/Visualize",
+    "url": "https://github.com/Aaryan1524/Visualize",
+    "path": ".",
+    "commit": "688a8640815cfe7de3264bc7b822ca398dfc6089"
+  },
+  "license": "MIT",
+  "stars_at_import": 1631,
+  "added": "2026-12-12",
+  "requires": [
+    "Node.js 24+",
+    "Chrome/Chromium (visual QA)",
+    "npm/pnpm install once"
+  ],
+  "entry": "full",
+  "adapted": true,
+  "adaptations": "Excluded upstream gallery/ (rendered lesson media); everything else verbatim.",
+  "tags": [
+    "3d",
+    "generative"
+  ],
+  "special": false
+}
