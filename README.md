@@ -195,7 +195,7 @@ categories because provenance, not topic, is its axis.
 ## At a glance
 
 <!-- GENERATED:INDEX:START -->
-**156 skills · 8 categories · 12 link-only**
+**157 skills · 8 categories · 12 link-only**
 
 | Category | Skills | Scope | Page |
 |---|---|---|---|
@@ -203,7 +203,7 @@ categories because provenance, not topic, is its axis.
 | Design | 30 | Visual and interface design: design systems, styling, branding, and generated visuals. | [Browse →](categories/design/README.md) |
 | Development | 46 | Building software: planning, implementation, testing, debugging, and harness workflows. | [Browse →](categories/development/README.md) |
 | Marketing | 19 | Go-to-market: positioning, copy, content, social, and launches. | [Browse →](categories/marketing/README.md) |
-| Media | 16 | Media production: video creation and editing, motion, and filmmaking craft. | [Browse →](categories/media/README.md) |
+| Media | 17 | Media production: video creation and editing, motion, and filmmaking craft. | [Browse →](categories/media/README.md) |
 | Research | 19 | Finding things out: social-media research, deep research, search, and literature. | [Browse →](categories/research/README.md) |
 | Reverse Engineering | 3 | Understanding compiled and shipped artifacts — and hardening your own against it. | [Browse →](categories/reverse-engineering/README.md) |
 | Security | 19 | Defending systems: secure coding, API testing, threat modeling, and incident readiness. | [Browse →](categories/security/README.md) |
@@ -396,7 +396,7 @@ categories because provenance, not topic, is its axis.
 | [product-marketing](categories/marketing/product-marketing/) | Creates the product-marketing context doc - positioning, audience, ICP, brand voice - that the other marketing skills build on. | The foundation of the marketing set: write the context once, reuse it in every campaign. | — | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) @ 88c79f6 |
 | [social](categories/marketing/social/) | Creates, schedules, and optimizes social media content across the major platforms. | Directly useful for running and growing social and channel presences. | — | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) @ 88c79f6 |
 
-### [Media](categories/media/README.md) (16)
+### [Media](categories/media/README.md) (17)
 
 | Skill | What it does | Why it's here | Requires | Source |
 |---|---|---|---|---|
@@ -415,6 +415,7 @@ categories because provenance, not topic, is its axis.
 | [to-gif](categories/media/to-gif/) | Turn a technical concept into an animated LinkedIn infographic (GIF + MP4 + caption) walking one real-world example row by row. | A tight, example-driven explainer format Prime lacked; deterministic render(t) engine with a worked example to copy. | Node.js; headless Chrome | [vahidvdn/skills](https://github.com/vahidvdn/skills) @ be73c6d |
 | [to-jpeg](categories/media/to-jpeg/) | Design a static image (cover, banner, social post) in a brand’s own colours, fonts and logo, rendered to a sharp JPEG with variants. | Brand-true static visuals from a URL — complements the design guidance skills with an actual render pipeline. | headless Chrome | [vahidvdn/skills](https://github.com/vahidvdn/skills) @ be73c6d |
 | [video](categories/media/video/) | Guides AI and programmatic video production: avatars, demos, explainers, and generation pipelines. | Video is the highest-reach format; this maps the current tool landscape into workflows. | — | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) @ 88c79f6 |
+| [visualize](categories/media/visualize/) | Build interactive, voice-guided visual explanations: topics route to a Three.js matte-clay 3D CAD engine (physical objects, machines, devices) or a 2D tactile conceptual studio (algorithms, protocols, ML, math, finance), wrapped in a cinema-minimal player with Kokoro voiceover, headless-Chrome visual QA and dual fresh-context verification. Outputs a standalone offline HTML page. | Fills the visual-explanation gap in Media — Archify does validated diagrams, nano-banana-parallax does image-gen storytelling; neither does voice-guided 3D/2D concept explanations with physics verification. Adapted import: upstream gallery/ (60M of rendered lessons) excluded; examples/ kept because the skill reads flagship scenes from it. | Node.js 24+; Chrome/Chromium (visual QA); npm/pnpm install once | [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) @ 688a864 |
 | [voicestudio](categories/media/voicestudio/) | Drives a locally running VoiceStudio backend (REST API or MCP): text-to-speech with saved or designed voices, voice cloning, transcription, and automated dubbing or narration workflows. | The collection's only voice skill: local-first speech generation and cloning, no cloud TTS account — nothing else in Prime-agent makes or processes spoken audio. | VoiceStudio backend running locally (localhost:3900) | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) @ c88bf70 |
 
 ### [Research](categories/research/README.md) (19)
