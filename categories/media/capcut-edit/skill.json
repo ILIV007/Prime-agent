@@ -1,0 +1,28 @@
+{
+  "name": "capcut-edit",
+  "title": "CapCut Edit",
+  "description": "Edit CapCut / JianYing video drafts from the CLI — subtitles, timing, speed, volume, templates, animations, and long-form-to-shorts cuts, via deterministic scripts over the draft JSON store.",
+  "why": "Prime had no CapCut/JianYing editing entry; this fills the short-form draft-editing slot next to ffmpeg-skill. Caveats: unofficial CLI (not affiliated with ByteDance); use capcut-cli >=0.18.0 only (<=0.17.x had injection issues); `caption --cloud` uploads audio to ByteDance (opt-in) — local paths stay local.",
+  "category": "media",
+  "source": {
+    "repo": "renezander030/capcut-cli",
+    "url": "https://github.com/renezander030/capcut-cli",
+    "path": "skills/capcut-edit",
+    "commit": "52443b1845bc15bc0046411843c3816ba2376753"
+  },
+  "license": "MIT",
+  "stars_at_import": 1400,
+  "added": "2026-12-19",
+  "requires": [
+    "Node.js 18+",
+    "capcut-cli >=0.18.0 (unofficial)"
+  ],
+  "entry": "full",
+  "adapted": false,
+  "adaptations": "",
+  "tags": [
+    "video",
+    "automation"
+  ],
+  "special": false
+}

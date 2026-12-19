@@ -1,5 +1,5 @@
 {
-  "count": 10,
+  "count": 17,
   "tools": [
     {
       "access": "Runs locally as a CLI over your repository and writes graph artifacts to disk; no account needed for local use.",
@@ -170,6 +170,125 @@
       "stars_at_import": 28363,
       "title": "Text to CAD",
       "why": "Prime had no CAD entry anywhere; this is the shelf's physical-design slot — text in, manufacturable parts out, with the telemetry caveat stated plainly."
+    },
+    {
+      "access": "Runs locally (Rust crate / WASM in the browser); no account, no network calls of its own. Very young project — created 2026-12-07, so treat the API as unstable.",
+      "added": "2026-12-19",
+      "description": "Rust/WASM UV unwrapping for 3D meshes — computes texture-space layouts in the browser or from Rust, no native install.",
+      "kind": "library",
+      "license": "MIT",
+      "name": "foil",
+      "paid": false,
+      "source": {
+        "commit": "805c2c99a996652735521d4166e7af585584313f",
+        "repo": "codepawl/foil",
+        "url": "https://github.com/codepawl/foil"
+      },
+      "stars_at_import": 257,
+      "title": "Foil",
+      "why": "Prime's 3D entries cover scene building and rendering; nothing unwraps UVs. Foil fills that mesh-prep slot."
+    },
+    {
+      "access": "Runs locally in the browser alongside Three.js; no account or network calls. Brand-new — created 2026-12-14 with no npm release yet, so pin the exact commit and expect breaking changes.",
+      "added": "2026-12-19",
+      "description": "Procedural vegetation for Three.js — generates grass/plant coverage for 3D scenes from code instead of hand-placed assets.",
+      "kind": "library",
+      "license": "MIT",
+      "name": "weedsjs",
+      "paid": false,
+      "source": {
+        "commit": "50ccd6008a441b145da415fdd9270e40783a10c9",
+        "repo": "maxliebscher/WeedsJS",
+        "url": "https://github.com/maxliebscher/WeedsJS"
+      },
+      "stars_at_import": 148,
+      "title": "WeedsJS",
+      "why": "Complements threeui and the 3D skills: ready-made scene components exist, procedural ground cover did not."
+    },
+    {
+      "access": "Runs locally (Python + FFmpeg/LaTeX toolchain for rendering); no account, no network calls of its own.",
+      "added": "2026-12-19",
+      "description": "Manim Community's animation engine for explanatory math/science videos — scenes are Python code, rendered to video.",
+      "kind": "library",
+      "license": "MIT",
+      "name": "manim",
+      "paid": false,
+      "source": {
+        "commit": "637c86fd63af247eee6adde55fb9280a8e2ac422",
+        "repo": "ManimCommunity/manim",
+        "url": "https://github.com/ManimCommunity/manim"
+      },
+      "stars_at_import": 44458,
+      "title": "Manim",
+      "why": "The strongest of the animation-list candidates: programmatic explainer video is a job no Prime entry covers (Remotion is React/web, GSAP is browser motion)."
+    },
+    {
+      "access": "Runs locally (Node/Vite editor + renderer); no account or network calls of its own. Note: upstream has been quiet for ~5 months (last push 2026-07-02) — stable but slow-moving.",
+      "added": "2026-12-19",
+      "description": "TypeScript library for programmatic animated videos with a real-time editor preview — code-driven explainers and motion graphics.",
+      "kind": "library",
+      "license": "MIT",
+      "name": "motion-canvas",
+      "paid": false,
+      "source": {
+        "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+        "repo": "motion-canvas/motion-canvas",
+        "url": "https://github.com/motion-canvas/motion-canvas"
+      },
+      "stars_at_import": 21360,
+      "title": "Motion Canvas",
+      "why": "Fills the code-driven explainer slot on the web side, next to Manim (Python) and Remotion (React rendering)."
+    },
+    {
+      "access": "Runs locally in the browser/app bundle; no account or network calls of its own. (Motion+ paid extras exist upstream; the core library here is MIT.)",
+      "added": "2026-12-19",
+      "description": "Motion (formerly Framer Motion) — production animation library for React and vanilla JS: gestures, layout animation, scroll effects.",
+      "kind": "library",
+      "license": "MIT",
+      "name": "motion",
+      "paid": false,
+      "source": {
+        "commit": "95c12c662dafdc03a923567d930a132b33e585f4",
+        "repo": "motiondivision/motion",
+        "url": "https://github.com/motiondivision/motion"
+      },
+      "stars_at_import": 36946,
+      "title": "Motion",
+      "why": "GSAP covers imperative web animation in Prime; Motion is the declarative React-native counterpart agents reach for in component code."
+    },
+    {
+      "access": "Runs locally in the browser; loads only the animation JSON you point it at. Mature/stable — upstream pushes are infrequent because the player is finished, not abandoned.",
+      "added": "2026-12-19",
+      "description": "Airbnb's Lottie player — renders After Effects animations exported as JSON (Bodymovin) natively on web and mobile.",
+      "kind": "library",
+      "license": "MIT",
+      "name": "lottie-web",
+      "paid": false,
+      "source": {
+        "commit": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+        "repo": "airbnb/lottie-web",
+        "url": "https://github.com/airbnb/lottie-web"
+      },
+      "stars_at_import": 33174,
+      "title": "Lottie Web",
+      "why": "The standard way agents ship designer-made vector animation; no Prime entry covers Lottie playback."
+    },
+    {
+      "access": "Runs locally in the browser; no account or network calls of its own. (Licence text in the repo LICENSE file is MIT; GitHub's detector reports NOASSERTION.)",
+      "added": "2026-12-19",
+      "description": "2D canvas framework for interactive graphics — shapes, layers, drag-and-drop, and event handling on HTML5 canvas.",
+      "kind": "library",
+      "license": "MIT",
+      "name": "konva",
+      "paid": false,
+      "source": {
+        "commit": "b836e3c6a0cdda3995e67a6f8a3acf62213e270b",
+        "repo": "konvajs/konva",
+        "url": "https://github.com/konvajs/konva"
+      },
+      "stars_at_import": 15385,
+      "title": "Konva",
+      "why": "Prime's canvas coverage is 3D (Three.js) and DOM animation (GSAP/Motion); Konva is the interactive 2D canvas slot (editors, diagrams, whiteboards)."
     }
   ]
 }
