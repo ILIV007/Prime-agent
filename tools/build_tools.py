@@ -6,7 +6,7 @@ Usage:
   python3 tools/build_tools.py --check   # exit non-zero if stale/invalid
 
 Stdlib only. Repo root is the parent of this script's directory.
-The shelf is deliberately small: a hard cap of 12 entries, metadata and
+The shelf is deliberately small: a hard cap of 20 entries (raised from 12 on 2026-12-19: wolf approved a 7-entry animation/3D library batch taking the shelf to 17; the cap stays a curation brake, not a target), metadata and
 links only (no vendored files), and every entry must carry an `access`
 line stating plainly what the tool runs, reaches, or costs. A tool is a
 standalone utility an agent (or its human) uses directly — not a
@@ -23,7 +23,7 @@ MANIFEST = ROOT / "tools.json"
 README = ROOT / "README.md"
 START = "<!-- GENERATED:TOOLS:START -->"
 END = "<!-- GENERATED:TOOLS:END -->"
-CAP = 12
+CAP = 20
 REQUIRED = ["name", "title", "kind", "description", "why", "source", "license",
             "stars_at_import", "added", "access", "paid"]
 SOURCE_FIELDS = ["repo", "url", "commit"]
