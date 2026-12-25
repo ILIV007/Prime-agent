@@ -1,0 +1,24 @@
+{
+  "adaptations": "",
+  "adapted": false,
+  "added": "2026-12-25",
+  "category": "design",
+  "description": "Write and review interface copy like a content designer: buttons as verb + thing, two-sentence blame-free errors, destructive confirmations that name the thing, empty states with one next step, one name per concept, Sentence case, real plurals. Ships a zero-dependency copy linter/checker for JSX, Vue, Svelte, HTML and locale files.",
+  "entry": "full",
+  "license": "MIT",
+  "name": "ux-writing",
+  "requires": [],
+  "source": {
+    "commit": "d8a6fce388d52d30c88a4e5844d225111c826bb8",
+    "path": "skills/ux-writing",
+    "repo": "batuhankarasakal/Skills",
+    "url": "https://github.com/batuhankarasakal/Skills"
+  },
+  "special": false,
+  "stars_at_import": 144,
+  "tags": [
+    "content"
+  ],
+  "title": "UX Writing",
+  "why": "Prime had marketing copywriting but no dedicated microcopy/interface-copy skill; this fills that gap. Young source repo (created 2026-10-25, ~100 stars at pre-check) — stated plainly; its linter scripts were skimmed before import (node:fs/path only, no network or env access)."
+}

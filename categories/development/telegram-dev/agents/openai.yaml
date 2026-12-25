@@ -1,0 +1,6 @@
+interface:
+  display_name: "Telegram Development"
+  short_description: "Current Telegram APIs, bots, clients and platform features"
+  default_prompt: "Use $telegram-dev to implement the requested Telegram behavior using current official sources."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,24 @@
+{
+  "adaptations": "Imported as ONE entry: the upstream router skill (skills/py-review) plus its five focused sibling skills vendored verbatim under focused/ (py-type-safety, py-error-handling, py-anti-patterns, py-async-patterns, py-code-style), so the router's routing table resolves inside this folder. One line in SKILL.md's portability note was adjusted to point the static-checklist path at focused/<name>/SKILL.md. Upstream repo-level validate/regression scripts and tests were not vendored.",
+  "adapted": true,
+  "added": "2026-12-25",
+  "category": "development",
+  "description": "Python-specific code review router: orient on project version, maturity and toolchain, then load only the focused rule sets that match the change — type safety, error handling, anti-patterns, async behaviour and code style (bundled under focused/). Findings cite file and line; version-sensitive rules carry their own Python caveats.",
+  "entry": "full",
+  "license": "MIT",
+  "name": "py-review",
+  "requires": [],
+  "source": {
+    "commit": "7659b44867f6670b1f1a54caf18d3d83e05ef636",
+    "path": "skills/py-review",
+    "repo": "CodeSigils/py-review-skill",
+    "url": "https://github.com/CodeSigils/py-review-skill"
+  },
+  "special": false,
+  "stars_at_import": 0,
+  "tags": [
+    "workflow"
+  ],
+  "title": "Python Review (py-review)",
+  "why": "Prime's code-review skills are generic process, not Python-specific; this is the Python rule set. Young, zero-star source (created 2026-07-07) — stated plainly. Licence is MIT with attribution preserved in the vendored LICENSE (portions derived from wshobson/agents)."
+}

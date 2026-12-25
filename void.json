@@ -1,6 +1,6 @@
 {
   "about": "Void is a link-only shelf for things that were vetted and found genuinely valuable, but do not belong in the collection: they are platforms, plugins, dashboards, or infrastructure — not standalone skills — or they duplicate an entry that already exists. Void entries are NOT skills and are never counted anywhere: not in the skills total, not in any category, not in the MCP count, not in tag statistics. Nothing here is vendored; each entry only links to its source. No cap — admission is by merit alone: vetted, genuinely valuable, and not for the main collection. Void never flows into skills.json or mcps.json.",
-  "count": 26,
+  "count": 31,
   "entries": [
     {
       "added": "2026-11-14",
@@ -391,6 +391,81 @@
       "title": "Claude Code Best Practice",
       "why_not_included": "Reference documentation, not a skill or tool to adopt, so it is recorded link-only. Its bundled skills are demos (weather/clock/presentation) and are not imported; its sample settings.json grants blanket Bash/Edit/Write(*) — read the guide, do not copy the config.",
       "why_valuable": "A single, well-organised map of every Claude Code building block — useful orientation for anyone wiring up that harness."
+    },
+    {
+      "added": "2026-12-25",
+      "description": "CSS transition recipes with a CLI and an agent skill.",
+      "license": "Custom (redistribution as a competing library prohibited; tooling MIT)",
+      "name": "transitions-dev",
+      "source": {
+        "commit": "fbd2aee22cc504cd8e33a604e1d05efa34719b1b",
+        "repo": "Jakubantalik/transitions.dev",
+        "url": "https://github.com/Jakubantalik/transitions.dev"
+      },
+      "stars_at_import": 7979,
+      "title": "transitions.dev",
+      "why_not_included": "Custom licence, not MIT: free use and modification in your own projects, but redistribution of the transitions library itself as a competing product is prohibited — so link-only, never vendored into Prime.",
+      "why_valuable": "A large, well-made catalogue of ready CSS transitions an agent can pull from per project."
+    },
+    {
+      "added": "2026-12-25",
+      "description": "A skill for building aiogram dialog menus, with a validator script.",
+      "license": "No licence",
+      "name": "aiogram-dialog-menus",
+      "source": {
+        "commit": "f7b708c44bd52e0d8d3b04cf587ca3133caff9fc",
+        "repo": "brianmok888/aiogram-dialog-menus-skill",
+        "url": "https://github.com/brianmok888/aiogram-dialog-menus-skill"
+      },
+      "stars_at_import": 2,
+      "title": "aiogram Dialog Menus",
+      "why_not_included": "The repo has NO licence, so nothing may be imported or redistributed — link-only pointer at most. Young, near-zero-star source.",
+      "why_valuable": "Fills a real Python/aiogram bot-building niche Prime does not cover."
+    },
+    {
+      "added": "2026-12-25",
+      "description": "End-to-end Telegram bot testing driven from a real logged-in Telethon userbot account.",
+      "license": "No licence",
+      "name": "tgbot-test",
+      "source": {
+        "commit": "03e3df3aab1463e88796051e2ab397fef6c593a2",
+        "repo": "xditya/tgbot-test-skill",
+        "url": "https://github.com/xditya/tgbot-test-skill"
+      },
+      "stars_at_import": 2,
+      "title": "tgbot-test",
+      "why_not_included": "No licence (nothing importable) AND it runs through a real logged-in Telethon userbot session — plain account/session risk: the testing account's credentials and session are exposed to the tooling and to Telegram's automation enforcement. Link-only; weigh that risk before any use. Single-day source repo.",
+      "why_valuable": "Testing a bot as a real user sees it catches what unit tests and Bot API mocks miss."
+    },
+    {
+      "added": "2026-12-25",
+      "description": "A large router collection of Telegram skills and recipes for Python bots and TypeScript Mini Apps (over a thousand files upstream).",
+      "license": "MIT",
+      "name": "awesome-telegram-skills",
+      "source": {
+        "commit": "9d855488b4740dbb29403769c4234cb60776a77e",
+        "repo": "Zulut30/awesome-telegram-skills",
+        "url": "https://github.com/Zulut30/awesome-telegram-skills"
+      },
+      "stars_at_import": 0,
+      "title": "Awesome Telegram Skills",
+      "why_not_included": "Far too large to import; recorded as a single link-only router entry — pull individual skills from upstream when a project needs them. Young (created 2026-10-06) and zero-star at import, stated plainly.",
+      "why_valuable": "One entry point to a broad Telegram skill catalogue Prime could never vendor wholesale."
+    },
+    {
+      "added": "2026-12-25",
+      "description": "Python packaging and build skills by Christian Heimes (PSF fellow, emeritus CPython core dev): bootstrap, build backends, free-threaded porting, secure release pipelines and more.",
+      "license": "Apache-2.0",
+      "name": "tiran-agent-skills",
+      "source": {
+        "commit": "0c51c24122b33afed31fd8d50534e089534f77a7",
+        "repo": "tiran/agent-skills",
+        "url": "https://github.com/tiran/agent-skills"
+      },
+      "stars_at_import": 6,
+      "title": "tiran/agent-skills",
+      "why_not_included": "Recorded as a link-only router entry rather than vendoring the set; pull individual skills from upstream when a packaging task needs them.",
+      "why_valuable": "Strongest provenance in its wave — deep, authoritative Python packaging/build knowledge Prime lacks."
     }
   ]
 }

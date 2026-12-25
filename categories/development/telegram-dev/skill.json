@@ -1,0 +1,27 @@
+{
+  "adaptations": "",
+  "adapted": false,
+  "added": "2026-12-25",
+  "category": "development",
+  "description": "Build, debug and migrate Telegram and TON integrations grounded in the current official documentation: bots (aiogram, python-telegram-bot, grammY), Mini Apps, TDLib/MTProto clients, payments, groups/channels and TON. Reference files per surface; the skill itself does not access accounts or execute Telegram actions.",
+  "entry": "full",
+  "license": "MIT",
+  "name": "telegram-dev",
+  "requires": [
+    "Companion MCP via uvx telegram-dev install (for the docs/checker tools the skill calls)"
+  ],
+  "source": {
+    "commit": "feeda210d3acfe764a648cdb881675baf01adef1",
+    "path": "skills/telegram-dev",
+    "repo": "Kay0k1/telegram-dev",
+    "url": "https://github.com/Kay0k1/telegram-dev"
+  },
+  "special": false,
+  "stars_at_import": 0,
+  "tags": [
+    "api",
+    "automation"
+  ],
+  "title": "Telegram Dev",
+  "why": "Prime's telegram-bot-workers covers raw Bot API on Cloudflare Workers; nothing covered documentation-grounded Bot API/Mini App/TON work across frameworks. Caveats stated plainly: young zero-star source (created 2026-09-24), and SKILL.md relies on companion MCP tools (list_telegram_sources, check_bot_api_call) that are NOT in this folder — install them with `uvx telegram-dev install`, otherwise the skill is incomplete. Checker/install scripts were skimmed clean before import; only the skill folder was vendored, not the whole repo. Development category (Cookbook is in-house originals only)."
+}
