@@ -1,5 +1,5 @@
 {
-  "count": 17,
+  "count": 20,
   "tools": [
     {
       "access": "Runs locally as a CLI over your repository and writes graph artifacts to disk; no account needed for local use.",
@@ -289,6 +289,57 @@
       "stars_at_import": 15385,
       "title": "Konva",
       "why": "Prime's canvas coverage is 3D (Three.js) and DOM animation (GSAP/Motion); Konva is the interactive 2D canvas slot (editors, diagrams, whiteboards)."
+    },
+    {
+      "access": "Installs into your own project via the shadcn registry and runs locally in the browser; no account, no paid tier.",
+      "added": "2026-12-25",
+      "description": "Animated shadcn chart components with a dual Recharts/ECharts engine, installed via registry; ships llms.txt, MCP and a skill.md for agents.",
+      "kind": "library",
+      "license": "MIT",
+      "name": "evilcharts",
+      "paid": false,
+      "source": {
+        "commit": "4c2dd7c9bae780703244265c9a4b509d40c055ad",
+        "repo": "legions-developer/evilcharts",
+        "url": "https://github.com/legions-developer/evilcharts"
+      },
+      "stars_at_import": 3359,
+      "title": "EvilCharts",
+      "why": "Prime had no component-library entry and no charts slot; this is the cleanest of the UI-library wave — MIT with no paid tier."
+    },
+    {
+      "access": "Libraries install from npm and run locally. Caveat: the on-device models/kits are NOT MIT — they carry a separate model licence and commercial use is paid; only the libraries are MIT.",
+      "added": "2026-12-25",
+      "description": "Per-effect npm packages for AI interfaces (border-beam and kin) plus an in-repo agent skill; the libraries are MIT.",
+      "kind": "library",
+      "license": "MIT (libraries); on-device models/kits separately licensed",
+      "name": "libraries-dev",
+      "paid": "Paid for commercial model/kit use",
+      "source": {
+        "commit": "3ea7a872c6d1e4ce0176c52925307891dde8d855",
+        "repo": "Jakubantalik/Libraries.dev",
+        "url": "https://github.com/Jakubantalik/Libraries.dev"
+      },
+      "stars_at_import": 5643,
+      "title": "Libraries.dev",
+      "why": "Distinct from chart/component entries: small installable AI-interface effects an agent can drop in per effect."
+    },
+    {
+      "access": "Installs into your own project via the shadcn registry and runs locally; the repo is MIT. Caveat: beUI Pro is a separate, separately licensed product and is not in the MIT repo.",
+      "added": "2026-12-25",
+      "description": "Motion-first React components via the shadcn registry, with MCP, llms.txt and an installable skill; the most mature of the UI-library wave (since 2024-01).",
+      "kind": "library",
+      "license": "MIT",
+      "name": "beui",
+      "paid": "beUI Pro separately licensed",
+      "source": {
+        "commit": "e65aed66bedfb04dd9e9848676cba34936ffcfa0",
+        "repo": "starc007/ui-components",
+        "url": "https://github.com/starc007/ui-components"
+      },
+      "stars_at_import": 2292,
+      "title": "beUI",
+      "why": "The general motion-component slot next to evilcharts (charts) and Libraries.dev (AI effects); oldest and most proven of the three."
     }
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "adaptations": "",
+  "adapted": false,
+  "added": "2026-12-25",
+  "category": "development",
+  "description": "Build, ship and secure Telegram Bot API HTML widgets — interactive mini-UIs inside a chat message (sendWidget and family, widget_query updates, the TelegramWidget JS object) — framework-agnostic, with adapters, patterns/pitfalls/security references and local checker/preview scripts.",
+  "entry": "full",
+  "license": "MIT",
+  "name": "telegram-widgets",
+  "requires": [],
+  "source": {
+    "commit": "c6fdfb422ba579c5def6d8ce2868f00dbbe60361",
+    "path": "skills/telegram-widgets",
+    "repo": "aislam23/telegram-widgets-skill",
+    "url": "https://github.com/aislam23/telegram-widgets-skill"
+  },
+  "special": false,
+  "stars_at_import": 0,
+  "tags": [
+    "api"
+  ],
+  "title": "Telegram Widgets",
+  "why": "No Prime entry covers Bot API widgets; the 10.4 widgets claim was verified against Telegram's official Bot API changelog before import, and the checker/preview scripts were skimmed clean (local only, no network/token). Caveat stated plainly: single-day, zero-star source repo (created and last pushed 2026-11-12). Development category (Cookbook is in-house originals only)."
+}

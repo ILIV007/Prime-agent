@@ -1,5 +1,5 @@
 {
-  "count": 158,
+  "count": 162,
   "skills": [
     {
       "adaptations": "Original skill, authored for this repository (Cookbook) by Rick on 2026-12-04 — not imported from upstream. The checklist topics were prompted by a short-form video listing app-performance tips (BreakingBreach reel, 2026-11-01); the video's gated toolkit was never opened, every instruction is written from scratch, and no benchmark figures are copied. source.commit records main's HEAD at authoring time; the skill's own history is this repo's history.",
@@ -849,6 +849,30 @@
       "special": true
     },
     {
+      "adaptations": "",
+      "adapted": false,
+      "added": "2026-12-25",
+      "category": "design",
+      "description": "Write and review interface copy like a content designer: buttons as verb + thing, two-sentence blame-free errors, destructive confirmations that name the thing, empty states with one next step, one name per concept, Sentence case, real plurals. Ships a zero-dependency copy linter/checker for JSX, Vue, Svelte, HTML and locale files.",
+      "entry": "full",
+      "license": "MIT",
+      "name": "ux-writing",
+      "requires": [],
+      "source": {
+        "commit": "d8a6fce388d52d30c88a4e5844d225111c826bb8",
+        "path": "skills/ux-writing",
+        "repo": "batuhankarasakal/Skills",
+        "url": "https://github.com/batuhankarasakal/Skills"
+      },
+      "special": false,
+      "stars_at_import": 144,
+      "tags": [
+        "content"
+      ],
+      "title": "UX Writing",
+      "why": "Prime had marketing copywriting but no dedicated microcopy/interface-copy skill; this fills that gap. Young source repo (created 2026-10-25, ~100 stars at pre-check) — stated plainly; its linter scripts were skimmed before import (node:fs/path only, no network or env access)."
+    },
+    {
       "name": "agent-architecture-audit",
       "title": "agent-architecture-audit",
       "description": "A 12-layer diagnostic stack for LLM apps — system prompt, session history, long-term memory, tool layer and more — hunting wrapper regression, memory pollution and hidden repair loops, with severity-ranked code-first fixes.",
@@ -1518,6 +1542,30 @@
       "special": false
     },
     {
+      "adaptations": "Imported as ONE entry: the upstream router skill (skills/py-review) plus its five focused sibling skills vendored verbatim under focused/ (py-type-safety, py-error-handling, py-anti-patterns, py-async-patterns, py-code-style), so the router's routing table resolves inside this folder. One line in SKILL.md's portability note was adjusted to point the static-checklist path at focused/<name>/SKILL.md. Upstream repo-level validate/regression scripts and tests were not vendored.",
+      "adapted": true,
+      "added": "2026-12-25",
+      "category": "development",
+      "description": "Python-specific code review router: orient on project version, maturity and toolchain, then load only the focused rule sets that match the change — type safety, error handling, anti-patterns, async behaviour and code style (bundled under focused/). Findings cite file and line; version-sensitive rules carry their own Python caveats.",
+      "entry": "full",
+      "license": "MIT",
+      "name": "py-review",
+      "requires": [],
+      "source": {
+        "commit": "7659b44867f6670b1f1a54caf18d3d83e05ef636",
+        "path": "skills/py-review",
+        "repo": "CodeSigils/py-review-skill",
+        "url": "https://github.com/CodeSigils/py-review-skill"
+      },
+      "special": false,
+      "stars_at_import": 0,
+      "tags": [
+        "workflow"
+      ],
+      "title": "Python Review (py-review)",
+      "why": "Prime's code-review skills are generic process, not Python-specific; this is the Python rule set. Young, zero-star source (created 2026-07-07) — stated plainly. Licence is MIT with attribution preserved in the vendored LICENSE (portions derived from wshobson/agents)."
+    },
+    {
       "name": "receiving-code-review",
       "title": "receiving-code-review",
       "description": "Receives code review feedback with technical rigor: verify each suggestion against the codebase before implementing it, push back with evidence when feedback is wrong, and never perform agreement or blindly implement.",
@@ -1696,6 +1744,57 @@
         "workflow"
       ],
       "special": false
+    },
+    {
+      "adaptations": "",
+      "adapted": false,
+      "added": "2026-12-25",
+      "category": "development",
+      "description": "Build, debug and migrate Telegram and TON integrations grounded in the current official documentation: bots (aiogram, python-telegram-bot, grammY), Mini Apps, TDLib/MTProto clients, payments, groups/channels and TON. Reference files per surface; the skill itself does not access accounts or execute Telegram actions.",
+      "entry": "full",
+      "license": "MIT",
+      "name": "telegram-dev",
+      "requires": [
+        "Companion MCP via uvx telegram-dev install (for the docs/checker tools the skill calls)"
+      ],
+      "source": {
+        "commit": "feeda210d3acfe764a648cdb881675baf01adef1",
+        "path": "skills/telegram-dev",
+        "repo": "Kay0k1/telegram-dev",
+        "url": "https://github.com/Kay0k1/telegram-dev"
+      },
+      "special": false,
+      "stars_at_import": 0,
+      "tags": [
+        "api",
+        "automation"
+      ],
+      "title": "Telegram Dev",
+      "why": "Prime's telegram-bot-workers covers raw Bot API on Cloudflare Workers; nothing covered documentation-grounded Bot API/Mini App/TON work across frameworks. Caveats stated plainly: young zero-star source (created 2026-09-24), and SKILL.md relies on companion MCP tools (list_telegram_sources, check_bot_api_call) that are NOT in this folder — install them with `uvx telegram-dev install`, otherwise the skill is incomplete. Checker/install scripts were skimmed clean before import; only the skill folder was vendored, not the whole repo. Development category (Cookbook is in-house originals only)."
+    },
+    {
+      "adaptations": "",
+      "adapted": false,
+      "added": "2026-12-25",
+      "category": "development",
+      "description": "Build, ship and secure Telegram Bot API HTML widgets — interactive mini-UIs inside a chat message (sendWidget and family, widget_query updates, the TelegramWidget JS object) — framework-agnostic, with adapters, patterns/pitfalls/security references and local checker/preview scripts.",
+      "entry": "full",
+      "license": "MIT",
+      "name": "telegram-widgets",
+      "requires": [],
+      "source": {
+        "commit": "c6fdfb422ba579c5def6d8ce2868f00dbbe60361",
+        "path": "skills/telegram-widgets",
+        "repo": "aislam23/telegram-widgets-skill",
+        "url": "https://github.com/aislam23/telegram-widgets-skill"
+      },
+      "special": false,
+      "stars_at_import": 0,
+      "tags": [
+        "api"
+      ],
+      "title": "Telegram Widgets",
+      "why": "No Prime entry covers Bot API widgets; the 10.4 widgets claim was verified against Telegram's official Bot API changelog before import, and the checker/preview scripts were skimmed clean (local only, no network/token). Caveat stated plainly: single-day, zero-star source repo (created and last pushed 2026-11-12). Development category (Cookbook is in-house originals only)."
     },
     {
       "name": "test-driven-development",
